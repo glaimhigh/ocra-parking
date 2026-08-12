@@ -1,0 +1,175 @@
+id,provider,provider_facility_id,airport,name,operator,street,house_number,city,state,postal_code,lat,lng,distance_m,parking_types,rating,raw_response_id
+80,cheap_airport_parking,1,LAX,105 Airport Parking,,,105,,,,33.9291222,-118.3953611,,Indoor Self,3.5,9
+97,cheap_airport_parking,5,LAX,405 Airport Parking,,,405,,,,33.9469222,-118.3695611,,Indoor Self Parking,3.5,9
+106,cheap_airport_parking,439,LAX,909 Pacific Coast Hwy Garage,,,909,,,,33.929497,-118.396762,,Covered Self,4.0,9
+109,cheap_airport_parking,141,LAX,9750 Airport Blvd,,,9750,,,,33.947997,-118.385475,,Self Parking,4.0,9
+111,cheap_airport_parking,140,LAX,9750 Airport Blvd,,,9750,,,,33.947997,-118.385475,,Covered Self,4.0,9
+103,cheap_airport_parking,301,LAX,AC Hotel by Marriott,,,,,,,33.926925,-118.390032,,Indoor Valet,4.0,9
+127,cheap_airport_parking,319,LAX,AC Hotel by Marriott,,,,,,,33.926925,-118.390032,,Indoor Self,4.5,9
+82,cheap_airport_parking,26,LAX,Airport Center Parking,,,,,,,33.94726,-118.38966,,Self-Park Garage,4.0,9
+87,cheap_airport_parking,27,LAX,Airport Center Parking,,,,,,,33.94726,-118.38966,,Rooftop Self,4.5,9
+90,cheap_airport_parking,65,LAX,Airport Spectrum Parking,,,,,,,33.945567,-118.382768,,Indoor Self,4.5,9
+114,cheap_airport_parking,447,LAX,Cambria LAX,,,,,,,33.918215,-118.393805,,Outdoor Self,4.0,9
+95,cheap_airport_parking,509,LAX,Embassy Suites LAX North,,,,,,,33.962482,-118.385398,,Covered Self,4.5,9
+104,cheap_airport_parking,402,LAX,Embassy Suites LAX South,,,,,,,33.930614,-118.400736,,Indoor Self,4.5,9
+113,cheap_airport_parking,317,LAX,FOX Auto Parks,,,,,,,33.944965,-118.371124,,Indoor Valet,4.0,9
+120,cheap_airport_parking,311,LAX,FOX Auto Parks,,,,,,,33.944965,-118.371124,,Outdoor Self,4.0,9
+121,cheap_airport_parking,3,LAX,FOX Auto Parks,,,,,,,33.944965,-118.371124,,Outdoor Valet,3.5,9
+93,cheap_airport_parking,465,LAX,Hilton Garden Inn,,,,,,,33.945309,-118.371437,,Indoor Self,4.5,9
+83,cheap_airport_parking,16,LAX,Hilton LAX Parking,,,,,,,33.946181,-118.38161,,Indoor Self,4.5,9
+88,cheap_airport_parking,17,LAX,Hilton LAX Parking,,,,,,,33.946181,-118.38161,,Indoor Valet,4.5,9
+130,cheap_airport_parking,355,LAX,Hyatt Place LAX El Segundo,,,,,,,33.926212,-118.386938,,Outdoor Self,4.0,9
+126,cheap_airport_parking,13,LAX,Hyatt Regency LAX Parking,,,,,,,33.94592,-118.39466,,Outdoor Valet,4.0,9
+84,cheap_airport_parking,109,LAX,Joe's Airport Parking,,,,,,,33.945867,-118.391975,,Rooftop Self,4.5,9
+98,cheap_airport_parking,174,LAX,Joe's Airport Parking,,,,,,,33.945867,-118.391975,,Self-Park Garage,4.5,9
+116,cheap_airport_parking,39,LAX,June Hotel Parking,,,,,,,33.95864,-118.418903,,Outdoor Self,4.0,9
+91,cheap_airport_parking,434,LAX,Kilroy Airport Center LAX,,,,,,,33.93096,-118.386047,,Covered Self,3.5,9
+92,cheap_airport_parking,494,LAX,Marina del Rey Marriott,,,,,,,33.982285,-118.459409,,Indoor Self,4.5,9
+81,cheap_airport_parking,21,LAX,Marriott LAX Parking,,,,,,,33.946181,-118.383844,,Indoor Self Parking,4.5,9
+123,cheap_airport_parking,22,LAX,Marriott LAX Parking,,,,,,,33.946181,-118.383844,,Indoor Valet Parking,4.5,9
+125,cheap_airport_parking,406,LAX,Official LAX Budget Lot,,,,,,,33.935896,-118.3747375,,Outdoor Self,4.5,9
+110,cheap_airport_parking,340,LAX,PrimePark LAX,,,,,,,33.965561,-118.361794,,Indoor Self,3.5,9
+79,cheap_airport_parking,4,LAX,QuikPark LAX,,,,,,,33.9468077,-118.3945883,,Indoor Self Parking,5.0,9
+96,cheap_airport_parking,67,LAX,Renaissance LAX Parking,,,,,,,33.949198,-118.385239,,Indoor Self,4.5,9
+115,cheap_airport_parking,341,LAX,Renaissance LAX Parking,,,,,,,33.949198,-118.385239,,Outdoor Valet,4.0,9
+122,cheap_airport_parking,57,LAX,Renaissance LAX Parking,,,,,,,33.949198,-118.385239,,Indoor Valet,4.5,9
+131,cheap_airport_parking,84,LAX,Sams Park,,,,,,,33.948958,-118.381012,,Outdoor Valet Parking,4.0,9
+102,cheap_airport_parking,68,LAX,Sheraton Gateway,,,,,,,33.946324,-118.39085,,Outdoor Valet,4.0,9
+101,cheap_airport_parking,316,LAX,Sonesta LAX,,,,,,,33.946222,-118.389068,,Outdoor Valet,4.0,9
+129,cheap_airport_parking,357,LAX,South Bay Airport Parking,,,,,,,33.929066,-118.396576,,Indoor Self,4.5,9
+132,cheap_airport_parking,358,LAX,South Bay Airport Parking,,,,,,,33.929066,-118.396576,,Indoor Valet,4.5,9
+94,cheap_airport_parking,475,LAX,South Garage LAX,,,,,,,33.93096,-118.386706,,Indoor Self,4.5,9
+128,cheap_airport_parking,15,LAX,Sunrise LAX Parking,,,,,,,33.9479,-118.39314,,Outdoor Self Parking,4.0,9
+117,cheap_airport_parking,455,LAX,The Parking Spot Century,,,,,,,33.945396,-118.38752,,Indoor Valet,5.0,9
+118,cheap_airport_parking,456,LAX,The Parking Spot Century,,,,,,,33.945396,-118.38752,,Rooftop Self,5.0,9
+119,cheap_airport_parking,454,LAX,The Parking Spot Century,,,,,,,33.945396,-118.38752,,Indoor Self,5.0,9
+107,cheap_airport_parking,452,LAX,The Parking Spot Sepulveda,,,,,,,33.95403,-118.397174,,Indoor Self,5.0,9
+108,cheap_airport_parking,453,LAX,The Parking Spot Sepulveda,,,,,,,33.95403,-118.397174,,Rooftop Self,5.0,9
+85,cheap_airport_parking,336,LAX,Top Spots in QuikPark,,,,,,,33.9468077,-118.394478,,Indoor Self,4.5,9
+112,cheap_airport_parking,339,LAX,UVP LAX Airport Parking,,,,,,,33.932628,-118.352493,,Outdoor Self,3.5,9
+99,cheap_airport_parking,10,LAX,Vpne Parking Garage,,,,,,,33.9462,-118.3695611,,Indoor Self Parking,3.5,9
+100,cheap_airport_parking,124,LAX,WallyPark Premier Garage,,,,,,,33.948224,-118.379694,,Rooftop Self Parking,4.5,9
+105,cheap_airport_parking,121,LAX,WallyPark Premier Garage,,,,,,,33.948224,-118.379694,,Self-Park Garage,4.5,9
+124,cheap_airport_parking,122,LAX,WallyPark Premier Garage,,,,,,,33.948224,-118.379694,,Indoor Valet Parking,4.5,9
+86,cheap_airport_parking,25,LAX,Westin Los Angeles Airport,,,,,,,33.9448,-118.3741,,Covered Valet Parking,4.5,9
+89,cheap_airport_parking,11,LAX,Westin Los Angeles Airport,,,,,,,33.9448,-118.3741,,Self Parking,4.5,9
+66,parkwhiz,57000,LAX,105 Airport Parking,,1901 E. Walnut Ave.,1901,El Segundo,CA,90245,33.92893652104612,-118.3955740556485,1865.0,"Attended, Covered, Valet, Restrooms (available)",4.055555555555555,8
+65,parkwhiz,10756,LAX,Airport Center Parking LAX,,5960 W. 98th St.,5960,Los Angeles,CA,90045,33.946559628660076,-118.38861119002107,1820.0,"Attended, Unobstructed, Covered, Security (available)",3.9166666666666665,8
+70,parkwhiz,57933,LAX,Airport Spectrum Garage LAX,,5757 W. Century Blvd.,5757,Los Angeles,CA,90045,33.94570754294817,-118.38255838090825,2349.0,"Attended, Covered, Unobstructed, Accessible (available)",4.366666666666667,8
+60,parkwhiz,12043,LAX,Embassy Suites LAX,,1440 E. Imperial Ave.,1440,El Segundo,CA,90245,33.93077588571933,-118.40074717998506,1439.0,"Covered, Restrooms, Unobstructed, Accessible (available)",3.78021978021978,8
+77,parkwhiz,56166,LAX,Fox Parking Lot - Los Angeles LAX - Valet,,10121 Glasgow Pl.,10121,Los Angeles,CA,90045,33.944381054316416,-118.37111815810206,3385.0,"Attended, Restrooms, Unobstructed, Electric Car Charging (available)",3.25,8
+76,parkwhiz,63866,LAX,Hilton Garden Inn LAX Los Angeles Airport Garage,,5249 W. Century Blvd.,5249,Los Angeles,CA,90045,33.94556224414063,-118.37182760238649,3331.0,"Attended, Covered, Security, Restrooms (available)",5.0,8
+61,parkwhiz,10755,LAX,Joe's Airport Parking LAX,,6151 W. Century Blvd.,6151,Los Angeles,CA,90045,33.94567694669231,-118.39248892691104,1449.0,"Attended, Unobstructed, Electric Car Charging, Covered (available)",4.2,8
+68,parkwhiz,56100,LAX,LAX Operating- 9750 Airport Blvd (Formerly Four Points by Sheraton),,9750 Airport Blvd.,9750,Los Angeles,CA,90045,33.947679266565984,-118.38588961945791,2096.0,"Attended, Security, Unobstructed, Accessible (available)",4.076923076923077,8
+67,parkwhiz,10480,LAX,Marriott Hotel LAX,,9938 Airport Blvd.,9938,Los Angeles,CA,90045,33.946123517736986,-118.38584750890733,2058.0,"Unobstructed, Attended, Covered, Security (available)",4.470899470899471,8
+59,parkwhiz,59931,LAX,QuikPark LAX  Garage,,9821 Vicksburg Ave.,9821,Los Angeles,CA,90045,33.94632307770008,-118.39428137987854,1311.0,"Covered, Unobstructed, Attended, Security (available)",4.693548387096774,8
+69,parkwhiz,8810,LAX,Renaissance LAX - Valet Kiosk,,5880 W. 96th St.,5880,Los Angeles,CA,90045,33.94925752859469,-118.38552296161653,2183.0,"Attended, Covered, Security, Valet (available)",4.5625,8
+63,parkwhiz,9299,LAX,Sam’s Parking LAX - Valet,,8923 S. Sepulveda Blvd.,8923,Los Angeles,CA,90045,33.95502,-118.39645,1741.0,"Attended, Security, Valet, Restrooms (available)",3.24242424242424,8
+62,parkwhiz,60204,LAX,Sheraton Gateway Parking LAX - Valet,,6101 W. Century Blvd.,6101,Los Angeles,CA,90045,33.94597315212469,-118.39020609855653,1661.0,"Attended, Valet, Covered, Security (available)",3.6666666666666665,8
+78,parkwhiz,55475,LAX,Simply Park LAX Airport Garage,,9920 S. La Cienega Blvd.,9920,Inglewood,CA,90301,33.94620516508708,-118.36911320686342,3588.0,"Attended, Covered, Unobstructed, Accessible (available)",2.75,8
+64,parkwhiz,2409,LAX,Sonesta LAX,,5985 W. Century Blvd.,5985,Los Angeles,CA,90045,33.94608043323579,-118.38883306947538,1788.0,"Attended, Security, Valet, Restrooms (available)",4.188908145580589,8
+72,parkwhiz,63919,LAX,Sonesta Select LAX – Lot (2000 E. Mariposa Ave.),,2000 E. Mariposa Ave.,2000,El Segundo,CA,90245,33.922886478010284,-118.39214050756712,2597.0,"Unobstructed, Attended, Covered, Security (limited)",2.5,8
+71,parkwhiz,64095,LAX,South Garage LAX,,2222 E. Imperial Hwy.,2222,El Segundo,CA,90245,33.929855313099885,-118.38548046833552,2478.0,"Covered, Unobstructed, Accessible, Electric Car Charging (available)",0.0,8
+74,parkwhiz,10119,LAX,VRC Airport Parking - 10100 Aviation Blvd. Lot,,5562 W. 102nd St.,5562,Los Angeles,CA,90045,33.94368629886898,-118.37781965732576,2762.0,"Attended, Valet, Restrooms, Accessible (available)",0.0,8
+73,parkwhiz,10300,LAX,WallyPark LAX Premier Garage,,9700 Bellanca Ave.,9700,Los Angeles,CA,90045,33.94794738107742,-118.37981387972832,2647.0,"Attended, Unobstructed, Electric Car Charging, Covered (available)",4.208333333333333,8
+75,parkwhiz,10487,LAX,Westin Hotel LAX,,10085 S. Concourse Way,10085,Los Angeles,CA,90045,33.944837824373046,-118.37479230020108,3050.0,"Attended, Security, Unobstructed, Covered (available)",4.603448275862069,8
+38,spothero,95586,LAX,105 Airport Parking - Covered Self Park,VPNE Parking,1929 East Walnut Avenue,1929,El Segundo,CA,90245,33.929048,-118.39561899999997,1484.440824483771,,3.4,7
+58,spothero,88636,LAX,1950 Sawtelle Blvd. (11269 La Grange Ave) LAX - Covered Self Park,Parcscan Inc Parking,11267 La Grange Avenue,11267,Los Angeles,CA,90025,34.041602,-118.443737,12492.55025528225,,4.8,7
+44,spothero,120273,LAX,405 Airport Parking - Covered Self Park,VPNE Parking,9800 South La Cienega Boulevard,9800,Inglewood,CA,90301,33.947217,-118.36952399999998,1725.5447213838843,,3.1,7
+27,spothero,131127,LAX,5430 W Century Blvd. - Uncovered Self Park,"Odorzx, INC. Parking",5430 West Century Boulevard,5430,Los Angeles,CA,90045,33.94511,-118.37541399999999,1170.2894648534025,monthly,3.9,7
+37,spothero,113110,LAX,909 PCH Garage - Covered Self Park,Ace Parking,909 N Pacific Coast Hwy S,909,El Segundo,CA,90245,33.929781,-118.396631,1478.0361932247363,monthly,4.4,7
+10,spothero,117003,LAX,9750 Airport Blvd - Covered Self Park,LAX Operating LLC Parking,9750 Airport Boulevard,9750,Los Angeles,CA,90045,33.947595,-118.384841,845.0336971372305,monthly,4.1,7
+11,spothero,123678,LAX,9750 Airport Blvd. - Uncovered Self Park,LAX Operating LLC Parking,9750 Airport Boulevard,9750,Los Angeles,CA,90045,33.947595,-118.384841,845.0336971372305,,4.6,7
+33,spothero,13257,LAX,AC Marriott - Covered Valet,Brand Enhance Parking - Los Angeles,2130 East Maple Avenue,2130,El Segundo,CA,90245,33.92680099999999,-118.386122,1454.3837121771678,monthly,4.5,7
+3,spothero,89053,LAX,Airport Center LAX - Uncovered Rooftop Self Park,WallyPark Parking,5960 West 98th Street,5960,Los Angeles,CA,90045,33.946955,-118.388059,736.6188072222743,,4.5,7
+8,spothero,4396,LAX,Airport Center Parking - Covered Self Park,WallyPark Parking,5960 West 98th Street,5960,Los Angeles,CA,90045,33.946955,-118.388059,804.9100632008413,,4.5,7
+1,spothero,4712,LAX,Airport Spectrum LAX - Covered Self Park,Airport Spectrum Parking,5757 West Century Boulevard,5757,Los Angeles,CA,90045,33.945903,-118.38265800000002,663.2090971555446,monthly,4.3,7
+49,spothero,4235,LAX,Airport Valet Curbside - Uncovered Curbside Valet,Airport Valet Curbside LAX Parking,8923 South Sepulveda Boulevard,8923,Los Angeles,CA,90045,33.955394000000005,-118.39654,1970.5778219749848,,5.0,7
+52,spothero,103770,LAX,Cambria LAX - Uncovered Self Park,PMC Parking,199 Continental Boulevard,199,El Segundo,CA,90245,33.917663999999995,-118.39255899999998,2535.360615356331,,4.6,7
+30,spothero,132416,LAX,City Center Parking - Covered Self Park,"City Center Parking, Inc.",5250 West Century Boulevard,5250,Los Angeles,CA,90045,33.94506100000001,-118.37184499999998,1418.692436078546,,4.5,7
+57,spothero,124965,LAX,Comet Motel LAX - Uncovered Self Park,Mannys Vending LLC Parking,10808 Avalon Boulevard,10808,Los Angeles,CA,90061,33.937899,-118.264959,11188.08502521799,monthly,2.5,7
+16,spothero,112582,LAX,Courtyard Marriott LAX - Uncovered Self Park,Parq Inc/Ocra Parking,6161 West Century Boulevard,6161,Los Angeles,CA,90045,33.94703,-118.393626,1018.5150762934225,,4.7,7
+7,spothero,112614,LAX,Embassy Suites LAX North - Covered Self Park,Parq Inc/Ocra Parking,9801 Airport Boulevard,9801,Los Angeles,CA,90045,33.946988,-118.386311,790.4314163756751,,4.5,7
+41,spothero,108975,LAX,Embassy Suites South LAX - Covered Self Park,Parq Inc/Ocra Parking,1440 East Imperial Avenue,1440,El Segundo,CA,90245,33.930884,-118.400717,1670.56227027717,,4.4,7
+51,spothero,97008,LAX,Fairfield by Marriott Inn & Suites LAX - Uncovered Self Park,Fairfield by Marriott LAX/EL Segundo Parking,525 North Pacific Coast Highway,525,El Segundo,CA,90245,33.923003,-118.39661699999999,2107.8217066898887,,3.6,7
+35,spothero,16398,LAX,Fox Parking LAX - Indoor Valet,Fox Rent A Car Inc Parking,10121 Glasgow Place,10121,Los Angeles,CA,90045,33.94405,-118.37103000000002,1465.9248282522922,,4.4,7
+32,spothero,16397,LAX,Fox Parking LAX - Uncovered Self Park,Fox Rent A Car Inc Parking,10121 Glasgow Place,10121,Los Angeles,CA,90045,33.94405,-118.37103000000002,1435.2199669653917,,4.3,7
+31,spothero,15931,LAX,Fox Parking LAX - Uncovered Valet,Fox Rent A Car Inc Parking,10121 Glasgow Place,10121,Los Angeles,CA,90045,33.94405,-118.37103000000002,1435.2199669653917,,4.0,7
+36,spothero,140376,LAX,Hilton Garden Inn LAX Los Angeles Airport - Covered Self Park,Hilton Garden Inn LAX Los Angeles Airport Parking,5249 West Century Boulevard,5249,Los Angeles,CA,90045,33.945714,-118.371798,1467.7057086792845,,4.3,7
+39,spothero,84565,LAX,Hyatt Place LAX El Segundo - Uncovered Self Park,Brand Enhance Parking - Los Angeles,750 North Nash Street,750,El Segundo,CA,90245,33.92625,-118.38701599999997,1513.9580663646932,,4.3,7
+14,spothero,4105,LAX,Joe's Airport Parking - Covered Self Park Garage,WallyPark Parking,6151 West Century Boulevard,6151,Los Angeles,CA,90045,33.94657999999999,-118.392563,905.0584934722284,,4.6,7
+9,spothero,89120,LAX,Joe's Airport Parking - LAX - Uncovered Rooftop Self Park,WallyPark Parking,6151 West Century Boulevard,6151,Los Angeles,CA,90045,33.94657999999999,-118.392563,823.3665069979603,,4.5,7
+23,spothero,114693,LAX,Kilroy Airport Center - Covered Self Park,Ace Parking,2240 East Imperial Highway,2240,El Segundo,CA,90245,33.929866999999994,-118.38484799999999,1119.3672642781103,monthly,4.5,7
+4,spothero,14934,LAX,LAX Marriott Hotel - Covered Self Park,Towne Parking,5855 West Century Boulevard,5855,Los Angeles,CA,90045,33.946461,-118.384288,743.4608152920338,,4.5,7
+5,spothero,15185,LAX,LAX Marriott Hotel - Uncovered Valet,Towne Parking,5855 West Century Boulevard,5855,Los Angeles,CA,90045,33.946461,-118.384288,768.3329572538131,,4.8,7
+50,spothero,7210,LAX,LAX Parking Curb Express - Covered Curbside Valet,LAXParking,8921 Sepulveda Boulevard,8921,Los Angeles,CA,90045,33.95340899999999,-118.395905,1971.811653986043,,5.0,7
+48,spothero,4236,LAX,LAX Parking Curb Express - Uncovered Curbside Valet,LAXParking,8921 Sepulveda Boulevard,8921,Los Angeles,CA,90045,33.95340899999999,-118.395905,1965.9597562713407,,,7
+34,spothero,89187,LAX,Lot 18 - Uncovered Self Park,Propark Parking,888 North Douglas Street,888,El Segundo,CA,90245,33.929197,-118.380549,1456.4205689934106,,4.7,7
+55,spothero,134788,LAX,Manhattan Beach Towers - Covered Self Park,Onni Group Parking,1230 Rosecrans Avenue,1230,Manhattan Beach,CA,90266,33.901416999999995,-118.39214999999999,4258.835253515572,,4.5,7
+56,spothero,4348,LAX,Marina del Rey Marriott - Covered Valet,Towne Parking,4100 Admiralty Way,4100,Marina del Rey,CA,90292,33.982427,-118.45981300000001,8273.917251325245,monthly,4.9,7
+54,spothero,31238,LAX,PrimePark LAX - Premier Self Park,Spring Parking System,401 West Florence Avenue,401,Inglewood,CA,90301,33.965910799999996,-118.36217420000001,3646.193835264028,,4.3,7
+19,spothero,107005,LAX,QuikPark LAX - Covered Self Park,Ace Parking,6200 West 98th Street,6200,Los Angeles,CA,90045,33.94713,-118.3941,1085.8620003767367,,4.8,7
+18,spothero,3310,LAX,Renaissance Hotel LAX - Covered Self Park,Towne Parking,9620 Airport Boulevard,9620,Los Angeles,CA,90045,33.948875,-118.384817,1063.091541371893,,4.8,7
+17,spothero,3222,LAX,Renaissance Hotel LAX - Covered Valet,Towne Parking,9620 Airport Boulevard,9620,Los Angeles,CA,90045,33.948875,-118.384817,1041.642302365892,,4.6,7
+26,spothero,3332,LAX,Sam's Park LAX - Covered Curbside Valet,Sam's Park - LAX Parking,5700 West 96th Street,5700,Los Angeles,CA,90045,33.94891299999999,-118.381616,1163.1196200644886,,1.0,7
+20,spothero,3333,LAX,Sam's Park LAX - Uncovered Curbside Valet,Sam's Park - LAX Parking,5700 West 96th Street,5700,Los Angeles,CA,90045,33.94891299999999,-118.381616,1090.3471077708573,,,7
+6,spothero,109011,LAX,Sheraton Gateway Hotel LAX - Uncovered Valet,AAA Parking,6101 West Century Boulevard,6101,Los Angeles,CA,90045,33.9458213,-118.3900764,772.2897615239041,,4.6,7
+42,spothero,89221,LAX,Simply Park LAX - Covered Self Park,VPNE Parking,9920 South La Cienega Boulevard,9920,Inglewood,CA,90301,33.946149,-118.36935199999999,1704.5250032391975,,3.7,7
+2,spothero,7105,LAX,Sonesta LAX - Uncovered Valet,AAA Parking,5985 W Century Blvd,5985,Los Angeles,CA,90045,33.946329999999996,-118.38902999999999,704.2315482221134,,4.0,7
+46,spothero,140869,LAX,Sonesta Select Los Angeles LAX El Segundo - Uncovered Self Park,Propark Parking,2000 East Mariposa Avenue,2000,El Segundo,CA,90245,33.922989,-118.391299,1898.089982609138,monthly,4.2,7
+22,spothero,112581,LAX,South Garage LAX - Covered Self Park,VPNE Parking,2222 Kilroy Center Road,2222,El Segundo,CA,90245,33.9298941,-118.385345,1113.2673370422237,,3.5,7
+15,spothero,12984,LAX,The Parking Spot Century - Covered Self Park,The Parking Spot,5701 West Century Boulevard,5701,Los Angeles,CA,90045,33.945914,-118.380454,930.4751810144437,,4.6,7
+13,spothero,12985,LAX,The Parking Spot Century - Covered Valet,The Parking Spot,5701 West Century Boulevard,5701,Los Angeles,CA,90045,33.945914,-118.380454,893.2843391783634,,3.7,7
+12,spothero,12983,LAX,The Parking Spot Century - Uncovered Rooftop Self Park,The Parking Spot,5701 West Century Boulevard,5701,Los Angeles,CA,90045,33.945914,-118.380454,855.9255982672335,,4.2,7
+47,spothero,13025,LAX,The Parking Spot Sepulveda - Covered Self Park,The Parking Spot,9101 South Sepulveda Boulevard,9101,Los Angeles,CA,90045,33.95400099999999,-118.398014,1910.6034269102026,,4.5,7
+45,spothero,13026,LAX,The Parking Spot Sepulveda - Uncovered Rooftop Self Park,The Parking Spot,9101 South Sepulveda Boulevard,9101,Los Angeles,CA,90045,33.95400099999999,-118.398014,1877.0991549117362,,4.0,7
+29,spothero,104599,LAX,The Westin LAX - Covered Self Park,Towne Parking,5400 West Century Boulevard,5400,Los Angeles,CA,90045,33.944673,-118.37376999999998,1254.1486063925408,,4.5,7
+40,spothero,89952,LAX,Travelodge LAX South - Uncovered Self Park,Travelodge LAX South Parking,1804 East Sycamore Avenue,1804,El Segundo,CA,90245,33.927699,-118.39669800000001,1664.353943009771,,4.3,7
+53,spothero,92286,LAX,UVP LAX - Uncovered Self Park,United Valet Parking,11200 Hawthorne Boulevard,11200,Inglewood,CA,90304,33.93253299999999,-118.351856,3273.253562526478,,4.4,7
+43,spothero,89353,LAX,VPNE Park LAX - Premium Ground Level Self Park,VPNE Parking,9920 South La Cienega Boulevard,9920,Inglewood,CA,90301,33.946149,-118.36935199999999,1704.5250032391975,,2.9,7
+25,spothero,7138,LAX,WallyPark LAX Premier - Covered Self Park,WallyPark Parking,9700 Bellanca Avenue,9700,Los Angeles,CA,90045,33.948436,-118.37925800000001,1133.8845650548271,,4.8,7
+24,spothero,7099,LAX,WallyPark LAX Premier - Covered Valet,WallyPark Parking,9700 Bellanca Avenue,9700,Los Angeles,CA,90045,33.948436,-118.37925800000001,1133.8845650548271,,5.0,7
+21,spothero,3330,LAX,WallyPark LAX Premier - Uncovered Rooftop Self Park,WallyPark Parking,9700 Bellanca Avenue,9700,Los Angeles,CA,90045,33.948436,-118.37925800000001,1098.3102637386733,,4.8,7
+28,spothero,3219,LAX,Westin LAX - Covered Valet,Towne Parking,5400 West Century Boulevard,5400,Los Angeles,CA,90045,33.944673,-118.37376999999998,1240.7813639045007,,4.8,7
+167,cheap_airport_parking,190,ORD,Blue Sky Parking,,,,,,,41.953782,-87.886099,,Indoor Valet,4.5,12
+173,cheap_airport_parking,191,ORD,Blue Sky Parking,,,,,,,41.953782,-87.886099,,Outdoor Valet,4.0,12
+168,cheap_airport_parking,195,ORD,Crowne Plaza O'Hare Parking,,,,,,,41.9776229,-87.8635409,,Self Parking,4.0,12
+165,cheap_airport_parking,273,ORD,Hyatt Place O'hare,,,,,,,42.002622,-87.885198,,Outdoor Self Parking,4.0,12
+169,cheap_airport_parking,464,ORD,Hyatt Regency ORD,,,,,,,41.980056,-87.862717,,Uncovered Self,4.5,12
+166,cheap_airport_parking,288,ORD,Loews Chicago O'Hare,,,,,,,41.974824,-87.863022,,Indoor Self Parking,4.5,12
+174,cheap_airport_parking,183,ORD,Park N' Jet,,,,,,,41.950989,-87.885537,,Outdoor Valet,4.0,12
+170,cheap_airport_parking,531,ORD,PreFlight ORD Airport,,,,,,,41.953668,-87.885569,,Uncovered Self,4.5,12
+171,cheap_airport_parking,532,ORD,PreFlight ORD Airport,,,,,,,41.953668,-87.885569,,Covered Self,4.5,12
+172,cheap_airport_parking,533,ORD,PreFlight ORD Airport,,,,,,,41.953668,-87.885569,,Premium Self Covered,4.5,12
+162,parkwhiz,59363,ORD,Hyatt Regency O’Hare Airport Lot,,9300 Bryn Mawr Ave.,9300,Rosemont,IL,60018,41.9807860878982,-87.85716176033021,2365.0,"Attended, Restrooms, Unobstructed, Covered (available)",4.571428571428571,11
+161,parkwhiz,15012,ORD,Loews Chicago O'Hare Hotel Garage,,5272 N. River Rd.,5272,Rosemont,IL,60018,41.9739278,-87.8624834,2060.0,"Attended, Covered, Security, Restrooms (available)",4.654054054054054,11
+163,parkwhiz,2162,ORD,Marriott Suites  O'Hare ORD,,6155 N. River Rd.,6155,Rosemont,IL,60018,41.98923058449169,-87.85950884219348,2374.0,"Unobstructed, Attended, Covered, Security (available)",4.668539325842697,11
+164,parkwhiz,65345,ORD,PreFlight Airport Parking Garage ORD,,4155 Mannheim Rd.,4155,Schiller Park,IL,60176,41.95402264821563,-87.88415014743806,2950.0,"Attended, Security, Restrooms, Unobstructed (available)",0.0,11
+159,spothero,32523,ORD,Baymont by Wyndham ORD - Uncovered Self Park,Baymont By Wyndham Addison - O' Hare Parking,600 East Lake Street,600,Addison,IL,60101,41.927912000000006,-87.972657,9106.338021574451,,4.7,10
+153,spothero,686,ORD,Chicago Marriott O'Hare - Uncovered Self Park,Marriott Chicago O'Hare Parking,8535 West Higgins Road,8535,Chicago,IL,60631,41.985773,-87.841127,3517.4050061489606,monthly,4.7,10
+144,spothero,1578,ORD,Chicago Marriott Suites O'Hare - Uncovered Self Park,Marriott Suites Rosemont Parking,"6155 North River Rod, Rosemont, IL 60018",6155,Rosemont,IL,60018,41.98845399999999,-87.858872,2374.472870989383,,4.7,10
+151,spothero,130501,ORD,Courtyard by Marriott Chicago O'Hare - Uncovered Self Park,Courtyard Chicago O`Hare Parking,2950 South River Road,2950,Des Plaines,IL,60018,41.999985,-87.864641,3052.421499789002,,4.4,10
+157,spothero,152325,ORD,Courtyard by Marriott Wood Dale / Itasca - Uncovered Self Park,Courtyard by Marriott Wood Dale / Itasca Parking,900 North Wood Dale Road,900,Wood Dale,IL,60191,41.982052,-87.980726,7959.542617651754,,3.1,10
+134,spothero,3609,ORD,Crowne Plaza O'Hare - Uncovered Self Park,F and F Realty Parking,5440 North River Road,5440,Rosemont,IL,60018,41.977473,-87.864336,1645.1579604858757,,4.7,10
+154,spothero,586,ORD,Cumberland Blue Line - Covered Self Park,SP+ Parking,5800 North Cumberland Avenue,5800,Chicago,IL,60631,41.983358,-87.838485,3866.8086607090518,monthly,4.4,10
+158,spothero,107533,ORD,Des Plaines Motel - Uncovered Self Park,PMC Parking,1322 Rand Road,1322,Des Plaines,IL,60016,42.0510232,-87.8905392,8279.129937780594,,4.5,10
+160,spothero,100876,ORD,DoubleTree by Hilton O'Hare (Schaumburg) - Uncovered Self Parking,Avasa Hospitality Parking,800 National Parkway,800,Schaumburg,IL,60173,42.044289,-88.050801,15679.578684774186,,4.6,10
+135,spothero,131203,ORD,Hilton Chicago O'Hare Airport - Uncovered Valet,Hilton O'Hare Chicago Parking,10000 West O'Hare Avenue,10000,Chicago,IL,60666,41.980259,-87.908986,1671.1856562989512,,4.8,10
+150,spothero,87538,ORD,Hyatt Centric Chicago O’Hare - Covered Self Park,Hyatt Rosemont ORD Parking,6350 North River Road,6350,Rosemont,IL,60018,41.995515999999995,-87.862282,2758.0516662999216,,4.7,10
+137,spothero,106017,ORD,Hyatt Regency O'Hare Chicago - Covered or Uncovered Self Park,MCR Investors Parking,9300 West Bryn Mawr Avenue,9300,Rosemont,IL,60018,41.981078999999994,-87.859454,2034.2181264035914,,4.7,10
+136,spothero,14742,ORD,Loews Chicago O'Hare - Covered Self Park,SP+ Parking,5300 North River Road,5300,Rosemont,IL,60018,41.974055,-87.863722,1721.1426971458475,,4.8,10
+146,spothero,3193,ORD,O'Hare Blue Sky Parking - Indoor Valet,O'Hare Blue Sky Parking,10415 United Parkway,10415,Schiller Park,IL,60176,41.953447,-87.886496,2554.709548375214,,4.9,10
+148,spothero,3194,ORD,O'Hare Blue Sky Parking - Uncovered Valet-Assist,O'Hare Blue Sky Parking,10415 United Parkway,10415,Schiller Park,IL,60176,41.953447,-87.886496,2559.486792676041,,4.8,10
+155,spothero,8589,ORD,Park & Ride Lot - Uncovered Self Park,8501 W. Higgins Parking,8501 West Higgins Road,8501,Chicago,IL,60631,41.9861,-87.838709,3901.8708303325634,monthly,4.8,10
+149,spothero,3016,ORD,PreFlight O'Hare - Covered Self Park,InterPark Parking,4155 North Mannheim Road,4155,Schiller Park,IL,60176,41.95356999999999,-87.885105,2561.9569516841098,,4.6,10
+147,spothero,2972,ORD,PreFlight O'Hare - Premium Covered Self Park,InterPark Parking,4155 North Mannheim Road,4155,Schiller Park,IL,60176,41.95356999999999,-87.885105,2559.4187229258423,,4.4,10
+145,spothero,3017,ORD,PreFlight O'Hare - Rooftop Self Park,InterPark Parking,4155 North Mannheim Road,4155,Schiller Park,IL,60176,41.95356999999999,-87.885105,2531.853921260121,,4.8,10
+138,spothero,11056,ORD,Rosemont Blue Line - Uncovered Self Park,SP+ Parking,5801 North River Road,5801,Rosemont,IL,60018,41.983566,-87.863188,2144.364497702715,monthly,4.5,10
+152,spothero,5073,ORD,Routes Airport Parking - Uncovered Valet,Routes Airport Parking,3901 Mannheim Road,3901,Schiller Park,IL,60176,41.948492,-87.884903,3162.3332784089625,,4.3,10
+142,spothero,13841,ORD,Sheraton Suites O'Hare - Covered Self Park,Sheraton Suites O'Hare Parking,6501 Mannheim Road,6501,Rosemont,IL,60018,41.997310999999996,-87.88379,2287.113457446993,,4.3,10
+140,spothero,53445,ORD,Sheraton Suites O'Hare - Covered Self Park (No Shuttle),Sheraton Suites O'Hare Parking,6501 Mannheim Road,6501,Rosemont,IL,60018,41.997310999999996,-87.88379,2286.6085310368435,,4.8,10
+141,spothero,13284,ORD,Sheraton Suites O'Hare - Uncovered Self Park,Sheraton Suites O'Hare Parking,6501 Mannheim Road,6501,Rosemont,IL,60018,41.997310999999996,-87.88379,2287.113457446993,,4.4,10
+139,spothero,53412,ORD,Sheraton Suites O'Hare - Uncovered Self Park (No Shuttle),Sheraton Suites O'Hare Parking,6501 Mannheim Road,6501,Rosemont,IL,60018,41.997310999999996,-87.88379,2286.6085310368435,,4.7,10
+156,spothero,88030,ORD,Super 8 by Wyndham O'Hare Airport - Uncovered Self Park,Super 8 by Wyndham O'Hare Parking,2951 West Touhy Avenue,2951,Elk Grove Village,IL,60007,42.00731999999999,-87.935756,5464.701429177756,,4.3,10
+133,spothero,12897,ORD,The Rose Hotel - Uncovered Self Park,Rose Hotel Parking,5200 Pearl Street,5200,Des Plaines,IL,60018,41.97396599999999,-87.870926,1141.6895447468337,,4.6,10
+143,spothero,58923,ORD,Westin O'Hare - Uncovered Self Park,Propark Parking,6100 North River Road,6100,Rosemont,IL,60018,41.98886,-87.861562,2309.7782755545713,,4.6,10

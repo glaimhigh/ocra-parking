@@ -1,0 +1,1701 @@
+{
+  "provider": "parkwhiz",
+  "airport": "LAX",
+  "window_start": "2026-09-10T10:00:00-07:00",
+  "window_end": "2026-09-13T18:00:00-07:00",
+  "url": "https://api.parkwhiz.com/v4/quotes/?q=venue_id:12&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00&fields=quote::default,quote:shared,location::default,location:timezone,location:address2,location:description,location:site_url,location:rating_summary",
+  "fetched_at": "2026-08-11T19:52:44+00:00",
+  "payload": [
+    {
+      "location_id": "59931",
+      "type": "offstreet",
+      "start_time": "2026-09-10T10:00:00.000-07:00",
+      "end_time": "2026-09-13T18:00:00.000-07:00",
+      "min_start": "2026-09-10T10:00:00.000-07:00",
+      "max_end": "2026-09-14T10:00:00.000-07:00",
+      "distance": {
+        "straight_line": {
+          "meters": 1311,
+          "feet": 4302
+        }
+      },
+      "purchase_options": [
+        {
+          "id": "aff2f7f3-ac18-42b3-acaf-e4b41ea3b999",
+          "start_time": "2026-09-10T10:00:00.000-07:00",
+          "end_time": "2026-09-13T18:00:00.000-07:00",
+          "min_start": "2026-09-10T10:00:00.000-07:00",
+          "max_end": "2026-09-14T10:00:00.000-07:00",
+          "base_price": {
+            "USD": "88.80"
+          },
+          "price": {
+            "USD": "110.84"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "22.04"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 6469875,
+              "start_time": "2026-09-10T10:00:00.000-07:00",
+              "end_time": "2026-09-13T18:00:00.000-07:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "shuttle": true,
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": false,
+            "display": {
+              "scan_code": "required"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Upon arrival pull a ticket to enter the garage",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77173/original/validation-icons-25.png?1453405554"
+                }
+              },
+              {
+                "instructions": "Park on levels 2 and above",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "Upon departure, show online reservation and the ticket to the cashier for validation",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77263/original/validation-icons-14.png?1453405604"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "IMPORTANT: You must present your ParkWhiz reservation (printed or digital) at the window. Customers without a valid reservation will be charged the full on-site rate without exception.\r\n\r\n\"No in and out privilege\"."
+          ],
+          "amenities": [
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "dropoff_instructions": "Free shuttle service to and from LAX 24/7.",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=59931&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      "seller_id": 505,
+      "quote_type": "transient",
+      "name": "",
+      "_embedded": {
+        "pw:location": {
+          "id": "59931",
+          "name": "QuikPark LAX  Garage",
+          "address1": "9821 Vicksburg Ave.",
+          "city": "Los Angeles",
+          "state": "CA",
+          "country": "US",
+          "currency": "USD",
+          "postal_code": "90045",
+          "description": "Quick and convenient parking garage in Westchester, this garage is just a block from the Los Angeles International Airport.\r\n\r\nMax Vehicle Height: 7'0\"\r\n\r\n\r\n\"No in and out privilege\".",
+          "timezone": "America/Los_Angeles",
+          "site_url": "/p/los-angeles-parking/9821-vicksburg-ave",
+          "rating_summary": {
+            "average_rating": 4.693548387096774,
+            "rating_count": 62
+          },
+          "entrances": [
+            {
+              "coordinates": [
+                33.94632307770008,
+                -118.39428137987854
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "position": 0,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932258/original/9821_Vicksburg_Ave3.png?1740409950",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932258/logo/9821_Vicksburg_Ave3.png?1740409950",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932258/gallery/9821_Vicksburg_Ave3.png?1740409951",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932258/gallery_thumb/9821_Vicksburg_Ave3.png?1740409951",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932258/search_thumb/9821_Vicksburg_Ave3.png?1740409951",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932258/res_ticket/9821_Vicksburg_Ave3.png?1740409951",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932258/hub_frontpage/9821_Vicksburg_Ave3.png?1740409951",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 1,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932252/original/9821_Vicksburg_Ave.png?1740409948",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932252/logo/9821_Vicksburg_Ave.png?1740409948",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932252/gallery/9821_Vicksburg_Ave.png?1740409948",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932252/gallery_thumb/9821_Vicksburg_Ave.png?1740409948",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932252/search_thumb/9821_Vicksburg_Ave.png?1740409948",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932252/res_ticket/9821_Vicksburg_Ave.png?1740409948",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932252/hub_frontpage/9821_Vicksburg_Ave.png?1740409949",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 2,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932246/original/9821_Vicksburg_Ave1.png?1740409945",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932246/logo/9821_Vicksburg_Ave1.png?1740409945",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932246/gallery/9821_Vicksburg_Ave1.png?1740409946",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932246/gallery_thumb/9821_Vicksburg_Ave1.png?1740409945",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932246/search_thumb/9821_Vicksburg_Ave1.png?1740409945",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932246/res_ticket/9821_Vicksburg_Ave1.png?1740409946",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932246/hub_frontpage/9821_Vicksburg_Ave1.png?1740409946",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 3,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932264/original/9821_Vicksburg_Ave2.png?1740409953",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932264/logo/9821_Vicksburg_Ave2.png?1740409953",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932264/gallery/9821_Vicksburg_Ave2.png?1740409954",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932264/gallery_thumb/9821_Vicksburg_Ave2.png?1740409953",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932264/search_thumb/9821_Vicksburg_Ave2.png?1740409953",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932264/res_ticket/9821_Vicksburg_Ave2.png?1740409953",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/932264/hub_frontpage/9821_Vicksburg_Ave2.png?1740409954",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "/locations/59931"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=location_id:59931&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "pw:reviews": {
+              "href": "/locations/59931/reviews"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        "pw:venue": {
+          "id": 12,
+          "name": "LAX Airport",
+          "address1": "5400 W. Century Blvd.",
+          "city": "Los Angeles",
+          "state": "CA",
+          "postal_code": "90045",
+          "coordinates": [
+            33.94240029061568,
+            -118.40766429908399
+          ],
+          "timezone": "America/Los_Angeles",
+          "description": "<p>If you\u2019re looking for the perfect parking space at Los Angeles Airport, you\u2019re in luck. ParkWhiz has resources you need for booking and reserving parking at LAX.</p>\r\n\r\n<p>With over 56 million people passing through every year, Los Angeles Airport is the world's 7th busiest airport, according to the Airports Council International. Finding the best LAX parking space can be a challenge, and it's not unusual for hundreds of people to miss their flights every day trying to find a nearby parking spot on time. </p>\r\n\r\n<p>How can you avoid stress when trying to find your LAX parking? Here are some suggestions: </p>\r\n\r\n<p>Get a map of Los Angeles International Airport and locate the ins and outs of the airport complex. Use the map on this page to know the different roads leading to and from the airport and where the best LAX parking facilities are located. It's a huge area and a working knowledge of its layout could come in handy anytime. </p>\r\n\r\n<p>Reserve your parking space in advance. Rates at nearby garages are provided and you can easily compute how much your parking would cost at a particular parking facility. Compare prices to see which facility is the best for you. Once you've made your choice, reserve your space online.</p>\r\n\r\n<p>Be prepared for anything. Confirm your booking for the parking space on the day of your flight, and bring some cash or your credit card with you to cover unanticipated expenses on the way to the airport. Be on the lookout for news about the airport, traffic in the area, and weather changes on the day of your flight. </p>\r\n\r\n<p>By familiarizing yourself with the airport complex, securing your parking space in advance, and coming prepared for the unexpected, traveling through LAX can be smooth and hassle-free.</p>\r\n\r\n<p>Parking at other airports:</p>\r\n<p><a href=\"https://www.parkwhiz.com/oakland-airport-parking\">Oakland Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/sfo-airport-parking\">San Francisco Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/san-diego-airport-parking\">San Diego Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/seattle-tacoma-international-airport-parking/\">Seattle-Tacoma Airport</a></p>",
+          "venue_type": "Airport",
+          "website": "http://www.lawa.org/lax/",
+          "enhanced_airport": true,
+          "outline": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                -118.408745,
+                33.941498
+              ],
+              [
+                -118.408745,
+                33.943302
+              ],
+              [
+                -118.406586,
+                33.943302
+              ],
+              [
+                -118.406586,
+                33.941498
+              ],
+              [
+                -118.408745,
+                33.941498
+              ]
+            ]
+          },
+          "_links": {
+            "self": {
+              "href": "/venues/12"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=venue_id:12&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "location_id": "12043",
+      "type": "offstreet",
+      "start_time": "2026-09-10T10:00:00.000-07:00",
+      "end_time": "2026-09-13T18:00:00.000-07:00",
+      "min_start": "2026-09-10T10:00:00.000-07:00",
+      "max_end": "2026-09-13T18:00:00.000-07:00",
+      "distance": {
+        "straight_line": {
+          "meters": 1439,
+          "feet": 4722
+        }
+      },
+      "purchase_options": [
+        {
+          "id": "afe0119c-3093-4eb5-9a8b-cb38032f5d68",
+          "start_time": "2026-09-10T10:00:00.000-07:00",
+          "end_time": "2026-09-13T18:00:00.000-07:00",
+          "min_start": "2026-09-10T10:00:00.000-07:00",
+          "max_end": "2026-09-13T18:00:00.000-07:00",
+          "base_price": {
+            "USD": "50.90"
+          },
+          "price": {
+            "USD": "55.99"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "5.09"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 6199824,
+              "start_time": "2026-09-10T10:00:00.000-07:00",
+              "end_time": "2026-09-13T18:00:00.000-07:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "shuttle": true,
+          "name": "Self Covered",
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "required"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Scan parking pass at entry gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              },
+              {
+                "instructions": "Park in any space not marked \"Reserved\"",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "Upon departure, scan parking pass at exit gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "Please be advised that the height limit for this location is 6'6\".\r\n\r\nRates are not applicable to hotel guests.\r\n\r\nShuttle Schedule to LAX Airport\r\n\r\nPlease be in front of the hotel 10 minutes prior to the scheduled departure.\r\n\r\n04:30 AM\r\n05:15 AM\r\n06:00 AM\r\n06:45 AM\r\n07:30 AM\r\n08:15 AM\r\n09:00 AM\r\n10:15 AM\r\n11:00 AM\r\n11:45 AM\r\n12:30 PM\r\n1:00 PM\r\n2:00 PM\r\n3:00 PM\r\n4:00 PM\r\n5:00 PM\r\n6:00 PM\r\n7:00 PM\r\n8:00 PM\r\n9:00 PM\r\n10:00 PM\r\n11:00 PM\r\n\r\n*********************\r\n\r\nAirport pick-up is upon request only. Please call (310) 640-3600 once you have your luggage and are at the pickup location. Pick-up will be upstairs at Departures next to a red sign that states \"Hotel & Private Parking Shuttles\"."
+          ],
+          "amenities": [
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "pickup_instructions": "LAX Pick-Up Schedule (Upon Request)\nOnce you have your luggage and are at the designated pick-up location, please call (310) 640-3600 to request transportation.\n\nPick-up Location: Upstairs at Departures next to the red sign labeled \u201cHotel & Private Parking Shuttles.\u201d",
+          "dropoff_instructions": "Please be in front of the hotel 10 minutes prior to the scheduled departure.\n\n4:30 AM - 10:00 AM: Every 30 minutes\n11:00 AM - 6:00 PM: Every 60 minutes  (on the hour)\n7:00 PM - 11:30 PM: Every 30 minutes",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=12043&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      "seller_id": 2189,
+      "quote_type": "transient",
+      "name": "",
+      "_embedded": {
+        "pw:location": {
+          "id": "12043",
+          "name": "Embassy Suites LAX",
+          "address1": "1440 E. Imperial Ave.",
+          "city": "El Segundo",
+          "state": "CA",
+          "country": "US",
+          "currency": "USD",
+          "postal_code": "90245",
+          "description": "Convenient and affordable self-park parking at the Embassy Suites in El Segundo. Just a short walk from Flight Path Museum & Learning Center, Zimmerman Automobile Driving Museum, and various restaurants and shops. \r\n\r\nPlease be advised that the height limit for this location is 6'6\".\r\n\r\nRates are not applicable to hotel guests.\r\n\r\nShuttle Schedule to LAX Airport\r\n\r\nPlease be in front of the hotel 10 minutes prior to the scheduled departure.\r\n\r\n04:30 AM\r\n05:15 AM\r\n06:00 AM\r\n06:45 AM\r\n07:30 AM\r\n08:15 AM\r\n09:00 AM\r\n10:15 AM\r\n11:00 AM\r\n11:45 AM\r\n12:30 PM\r\n1:00 PM\r\n2:00 PM\r\n3:00 PM\r\n4:00 PM\r\n5:00 PM\r\n6:00 PM\r\n7:00 PM\r\n8:00 PM\r\n9:00 PM\r\n10:00 PM\r\n11:00 PM\r\n\r\n*********************\r\n\r\nAirport pick-up is upon request only. Please call (310) 640-3600 once you have your luggage and are at the pickup location. Pick-up will be upstairs at Departures next to a red sign that states \"Hotel & Private Parking Shuttles\".",
+          "timezone": "America/Los_Angeles",
+          "site_url": "/p/el-segundo-parking/1440-e-imperial-ave",
+          "rating_summary": {
+            "average_rating": 3.78021978021978,
+            "rating_count": 91
+          },
+          "entrances": [
+            {
+              "coordinates": [
+                33.93077588571933,
+                -118.40074717998506
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "position": 5,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023753/original/Embassy_Suites_LAX_1.png?1775151979",
+                  "width": 1102,
+                  "height": 726
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023753/logo/Embassy_Suites_LAX_1.png?1775151979",
+                  "width": 150,
+                  "height": 99
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023753/gallery/Embassy_Suites_LAX_1.png?1775151980",
+                  "width": 800,
+                  "height": 527
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023753/gallery_thumb/Embassy_Suites_LAX_1.png?1775151979",
+                  "width": 100,
+                  "height": 66
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023753/search_thumb/Embassy_Suites_LAX_1.png?1775151979",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023753/res_ticket/Embassy_Suites_LAX_1.png?1775151980",
+                  "width": 300,
+                  "height": 198
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023753/hub_frontpage/Embassy_Suites_LAX_1.png?1775151980",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 6,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023759/original/Embassy_Suites_LAX_2.png?1775151982",
+                  "width": 1102,
+                  "height": 530
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023759/logo/Embassy_Suites_LAX_2.png?1775151982",
+                  "width": 150,
+                  "height": 72
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023759/gallery/Embassy_Suites_LAX_2.png?1775151983",
+                  "width": 800,
+                  "height": 385
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023759/gallery_thumb/Embassy_Suites_LAX_2.png?1775151982",
+                  "width": 100,
+                  "height": 48
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023759/search_thumb/Embassy_Suites_LAX_2.png?1775151982",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023759/res_ticket/Embassy_Suites_LAX_2.png?1775151983",
+                  "width": 300,
+                  "height": 144
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023759/hub_frontpage/Embassy_Suites_LAX_2.png?1775151983",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 7,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023765/original/Embassy_Suites_LAX_3.png?1775151985",
+                  "width": 1096,
+                  "height": 820
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023765/logo/Embassy_Suites_LAX_3.png?1775151986",
+                  "width": 134,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023765/gallery/Embassy_Suites_LAX_3.png?1775151986",
+                  "width": 800,
+                  "height": 599
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023765/gallery_thumb/Embassy_Suites_LAX_3.png?1775151986",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023765/search_thumb/Embassy_Suites_LAX_3.png?1775151986",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023765/res_ticket/Embassy_Suites_LAX_3.png?1775151986",
+                  "width": 300,
+                  "height": 224
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1023765/hub_frontpage/Embassy_Suites_LAX_3.png?1775151986",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "/locations/12043"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=location_id:12043&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "pw:reviews": {
+              "href": "/locations/12043/reviews"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        "pw:venue": {
+          "id": 12,
+          "name": "LAX Airport",
+          "address1": "5400 W. Century Blvd.",
+          "city": "Los Angeles",
+          "state": "CA",
+          "postal_code": "90045",
+          "coordinates": [
+            33.94240029061568,
+            -118.40766429908399
+          ],
+          "timezone": "America/Los_Angeles",
+          "description": "<p>If you\u2019re looking for the perfect parking space at Los Angeles Airport, you\u2019re in luck. ParkWhiz has resources you need for booking and reserving parking at LAX.</p>\r\n\r\n<p>With over 56 million people passing through every year, Los Angeles Airport is the world's 7th busiest airport, according to the Airports Council International. Finding the best LAX parking space can be a challenge, and it's not unusual for hundreds of people to miss their flights every day trying to find a nearby parking spot on time. </p>\r\n\r\n<p>How can you avoid stress when trying to find your LAX parking? Here are some suggestions: </p>\r\n\r\n<p>Get a map of Los Angeles International Airport and locate the ins and outs of the airport complex. Use the map on this page to know the different roads leading to and from the airport and where the best LAX parking facilities are located. It's a huge area and a working knowledge of its layout could come in handy anytime. </p>\r\n\r\n<p>Reserve your parking space in advance. Rates at nearby garages are provided and you can easily compute how much your parking would cost at a particular parking facility. Compare prices to see which facility is the best for you. Once you've made your choice, reserve your space online.</p>\r\n\r\n<p>Be prepared for anything. Confirm your booking for the parking space on the day of your flight, and bring some cash or your credit card with you to cover unanticipated expenses on the way to the airport. Be on the lookout for news about the airport, traffic in the area, and weather changes on the day of your flight. </p>\r\n\r\n<p>By familiarizing yourself with the airport complex, securing your parking space in advance, and coming prepared for the unexpected, traveling through LAX can be smooth and hassle-free.</p>\r\n\r\n<p>Parking at other airports:</p>\r\n<p><a href=\"https://www.parkwhiz.com/oakland-airport-parking\">Oakland Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/sfo-airport-parking\">San Francisco Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/san-diego-airport-parking\">San Diego Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/seattle-tacoma-international-airport-parking/\">Seattle-Tacoma Airport</a></p>",
+          "venue_type": "Airport",
+          "website": "http://www.lawa.org/lax/",
+          "enhanced_airport": true,
+          "outline": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                -118.408745,
+                33.941498
+              ],
+              [
+                -118.408745,
+                33.943302
+              ],
+              [
+                -118.406586,
+                33.943302
+              ],
+              [
+                -118.406586,
+                33.941498
+              ],
+              [
+                -118.408745,
+                33.941498
+              ]
+            ]
+          },
+          "_links": {
+            "self": {
+              "href": "/venues/12"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=venue_id:12&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "location_id": "10755",
+      "type": "offstreet",
+      "start_time": "2026-09-10T10:00:00.000-07:00",
+      "end_time": "2026-09-13T18:00:00.000-07:00",
+      "min_start": "2026-09-10T10:00:00.000-07:00",
+      "max_end": "2026-09-14T10:00:00.000-07:00",
+      "distance": {
+        "straight_line": {
+          "meters": 1449,
+          "feet": 4754
+        }
+      },
+      "purchase_options": [
+        {
+          "id": "4e76367e-ed87-410c-8d3b-14b636234005",
+          "start_time": "2026-09-10T10:00:00.000-07:00",
+          "end_time": "2026-09-13T18:00:00.000-07:00",
+          "min_start": "2026-09-10T10:00:00.000-07:00",
+          "max_end": "2026-09-14T10:00:00.000-07:00",
+          "base_price": {
+            "USD": "55.80"
+          },
+          "price": {
+            "USD": "68.98"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "11.16"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            },
+            {
+              "price": {
+                "USD": "2.02"
+              },
+              "type": "",
+              "label": "Sales Tax",
+              "parent_category": "Taxes & Fees",
+              "description": "Imposed by the local municipality."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 6544414,
+              "start_time": "2026-09-10T10:00:00.000-07:00",
+              "end_time": "2026-09-13T18:00:00.000-07:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "shuttle": true,
+          "name": "Self Rooftop",
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "required"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Scan parking pass at entry gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              },
+              {
+                "instructions": "Park in any space not marked \"Reserved\"",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "Upon departure, scan parking pass at exit gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "Please do not swipe a credit card to enter the facility, instead please scan your reservation. \r\n\r\nGarage clearance is 6' 6\".  Upon entry, scan your reservation from your confirmation email and follow the on-screen instructions.  On exit, scan your reservation again and follow the on-screen instructions.  If you have stayed past your reservation end date/time, you will be required to pay the additional balance during check out at the posted rate(s) listed at the lot.  There are no in-and-out privileges.  Every time you enter the facility you will start a new stay. \r\n\r\nUpon Return - In compliance with airport regulations, pick-up for Joe's Airport Parking guests is on the upper level (departures).  Please head upstairs to the red sign for Hotel & Private Parking Shuttles located outside of Ticketing.  Text \"shuttle\" to (310) 651-7178 for airport pickup. \r\n\r\nLimits of Liability:  \r\nTHIS CONTRACT LIMITS OUR LIABILITY \u2013 READ IT. Customer and Joe's Airport Parking agree as follows: This contract licenses you to park and lock one vehicle in a designated area at your sole risk and posted rates. Joe's Airport Parking does not guard or assume care, custody or control of your vehicle or its contents and is not responsible for fire, theft, damage or loss. Only a license to park is granted and no bailment created. YOU PARK YOUR CAR AT YOUR SOLE RISK; YOU AGREE to LOCK YOUR CAR.  JOE'S AIRPORT PARKING IS NOT RESPONSIBLE FOR YOUR POSSESSIONS AND THE CONTENTS OF YOUR VEHICLE. YOU AGREE TO THE POSTED RATES AND OPERATION HOURS. ANY VEHICLE LEFT AT JOE'S AIRPORT PARKING (OR APPLICABLE FACILITY) FOR MORE THAN 90-DAYS WITHOUT PRIOR AUTHORIZATION WILL BE SUBJECT TO TOW AND IMPOUND AT THE OWNER\u2019S EXPENSE. THIS CONTRACT CANNOT BE AMENDED OR ASSIGNED. THIS IS THE ENTIRE CONTRACT. CUSTOMER WAIVES ALL RIGHTS IN CONFLICT WITH THIS CONTRACT. \r\n\r\nCredit Card Policy:\r\nVisa, MasterCard, Discover, American Express. Note: cash and checks are not accepted.\r\n\r\nNo Oversize and Supersize Cars.\r\n\r\nWARNING: Breathing the air in this parking garage can expose you to chemicals including carbon monoxide and gasoline or diesel engine exhaust, which are known to the State of California to cause cancer and birth defects, or other reproductive harm. Do not stay in this area longer than necessary. For more information go to www.P65Warnings.ca.gov/parking.\r\n\r\nCovered parking is subject to availability and cannot be guaranteed at the time of arrival."
+          ],
+          "amenities": [
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "pickup_instructions": "Upon Return - In compliance with airport regulations, pick-up for Joe's Airport Parking guests is on the upper level (departures).  Please head upstairs to the red sign for Hotel & Private Parking Shuttles located outside of Ticketing.  For shuttle service, text \"shuttle\" to (310) 651-7178 for airport pickup.",
+          "dropoff_instructions": "You may park anywhere that doesn't say \"Reserved\", and then proceed to board the shuttle. 24-hour complimentary continuous shuttle service to and from LAX is available for all guests. Attendants are available to help load luggage.  Joe's Airport Parking LAX service offers some nice touches such as complimentary coffee and newspaper.\n\n\n*PLEASE NOTE: Depending on traffic at LAX, shuttles can take up to 20-25 minutes for pick-up/drop off.",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=10755&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "0ca9da8b-638c-4247-b8b5-1ab70dce2705",
+          "start_time": "2026-09-10T10:00:00.000-07:00",
+          "end_time": "2026-09-13T18:00:00.000-07:00",
+          "min_start": "2026-09-10T10:00:00.000-07:00",
+          "max_end": "2026-09-14T10:00:00.000-07:00",
+          "base_price": {
+            "USD": "75.80"
+          },
+          "price": {
+            "USD": "92.98"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "2.02"
+              },
+              "type": "",
+              "label": "Sales Tax",
+              "parent_category": "Taxes & Fees",
+              "description": "Imposed by the local municipality."
+            },
+            {
+              "price": {
+                "USD": "15.16"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 6199608,
+              "start_time": "2026-09-10T10:00:00.000-07:00",
+              "end_time": "2026-09-13T18:00:00.000-07:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "shuttle": true,
+          "name": "Self Covered",
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "required"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Scan parking pass at entry gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              },
+              {
+                "instructions": "Park in any space not marked \"Reserved\"",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "Upon departure, scan parking pass at exit gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "Please do not swipe a credit card to enter the facility, instead please scan your reservation. \r\n\r\nGarage clearance is 6' 6\".  Upon entry, scan your reservation from your confirmation email and follow the on-screen instructions.  On exit, scan your reservation again and follow the on-screen instructions.  If you have stayed past your reservation end date/time, you will be required to pay the additional balance during check out at the posted rate(s) listed at the lot.  There are no in-and-out privileges.  Every time you enter the facility you will start a new stay. \r\n\r\nUpon Return - In compliance with airport regulations, pick-up for Joe's Airport Parking guests is on the upper level (departures).  Please head upstairs to the red sign for Hotel & Private Parking Shuttles located outside of Ticketing.  Text \"shuttle\" to (310) 651-7178 for airport pickup. \r\n\r\nLimits of Liability:  \r\nTHIS CONTRACT LIMITS OUR LIABILITY \u2013 READ IT. Customer and Joe's Airport Parking agree as follows: This contract licenses you to park and lock one vehicle in a designated area at your sole risk and posted rates. Joe's Airport Parking does not guard or assume care, custody or control of your vehicle or its contents and is not responsible for fire, theft, damage or loss. Only a license to park is granted and no bailment created. YOU PARK YOUR CAR AT YOUR SOLE RISK; YOU AGREE to LOCK YOUR CAR.  JOE'S AIRPORT PARKING IS NOT RESPONSIBLE FOR YOUR POSSESSIONS AND THE CONTENTS OF YOUR VEHICLE. YOU AGREE TO THE POSTED RATES AND OPERATION HOURS. ANY VEHICLE LEFT AT JOE'S AIRPORT PARKING (OR APPLICABLE FACILITY) FOR MORE THAN 90-DAYS WITHOUT PRIOR AUTHORIZATION WILL BE SUBJECT TO TOW AND IMPOUND AT THE OWNER\u2019S EXPENSE. THIS CONTRACT CANNOT BE AMENDED OR ASSIGNED. THIS IS THE ENTIRE CONTRACT. CUSTOMER WAIVES ALL RIGHTS IN CONFLICT WITH THIS CONTRACT. \r\n\r\nCredit Card Policy:\r\nVisa, MasterCard, Discover, American Express. Note: cash and checks are not accepted.\r\n\r\nNo Oversize and Supersize Cars.\r\n\r\nWARNING: Breathing the air in this parking garage can expose you to chemicals including carbon monoxide and gasoline or diesel engine exhaust, which are known to the State of California to cause cancer and birth defects, or other reproductive harm. Do not stay in this area longer than necessary. For more information go to www.P65Warnings.ca.gov/parking.\r\n\r\nCovered parking is subject to availability and cannot be guaranteed at the time of arrival."
+          ],
+          "amenities": [
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "pickup_instructions": "Upon Return - In compliance with airport regulations, pick-up for Joe's Airport Parking guests is on the upper level (departures).  Please head upstairs to the red sign for Hotel & Private Parking Shuttles located outside of Ticketing.  For shuttle service, text \"shuttle\" to (310) 651-7178 for airport pickup.",
+          "dropoff_instructions": "You may park anywhere that doesn't say \"Reserved\", and then proceed to board the shuttle. 24-hour complimentary continuous shuttle service to and from LAX is available for all guests. Attendants are available to help load luggage.  Joe's Airport Parking LAX service offers some nice touches such as complimentary coffee and newspaper.\n\n\n*PLEASE NOTE: Depending on traffic at LAX, shuttles can take up to 20-25 minutes for pick-up/drop off.",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=10755&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      "seller_id": 2052,
+      "quote_type": "transient",
+      "name": "",
+      "_embedded": {
+        "pw:location": {
+          "id": "10755",
+          "name": "Joe's Airport Parking LAX",
+          "address1": "6151 W. Century Blvd.",
+          "city": "Los Angeles",
+          "state": "CA",
+          "country": "US",
+          "currency": "USD",
+          "postal_code": "90045",
+          "description": "Premier surface lot offers the best Los Angeles Airport parking experience. Open 24 hrs a day, this parking facility offers a shuttle service for quick access to and from LAX.\r\n\r\nPlease do not swipe a credit card to enter the facility, instead please scan your reservation. \r\n\r\nGarage clearance is 6' 6\".  Upon entry, scan your reservation from your confirmation email and follow the on-screen instructions.  On exit, scan your reservation again and follow the on-screen instructions.  If you have stayed past your reservation end date/time, you will be required to pay the additional balance during check out at the posted rate(s) listed at the lot.  There are no in-and-out privileges.  Every time you enter the facility you will start a new stay. \r\n\r\nUpon Return - In compliance with airport regulations, pick-up for Joe's Airport Parking guests is on the upper level (departures).  Please head upstairs to the red sign for Hotel & Private Parking Shuttles located outside of Ticketing.  Text \"shuttle\" to (310) 651-7178 for airport pickup. \r\n\r\nLimits of Liability:  \r\nTHIS CONTRACT LIMITS OUR LIABILITY \u2013 READ IT. Customer and Joe's Airport Parking agree as follows: This contract licenses you to park and lock one vehicle in a designated area at your sole risk and posted rates. Joe's Airport Parking does not guard or assume care, custody or control of your vehicle or its contents and is not responsible for fire, theft, damage or loss. Only a license to park is granted and no bailment created. YOU PARK YOUR CAR AT YOUR SOLE RISK; YOU AGREE to LOCK YOUR CAR.  JOE'S AIRPORT PARKING IS NOT RESPONSIBLE FOR YOUR POSSESSIONS AND THE CONTENTS OF YOUR VEHICLE. YOU AGREE TO THE POSTED RATES AND OPERATION HOURS. ANY VEHICLE LEFT AT JOE'S AIRPORT PARKING (OR APPLICABLE FACILITY) FOR MORE THAN 90-DAYS WITHOUT PRIOR AUTHORIZATION WILL BE SUBJECT TO TOW AND IMPOUND AT THE OWNER\u2019S EXPENSE. THIS CONTRACT CANNOT BE AMENDED OR ASSIGNED. THIS IS THE ENTIRE CONTRACT. CUSTOMER WAIVES ALL RIGHTS IN CONFLICT WITH THIS CONTRACT. \r\n\r\nCredit Card Policy:\r\nVisa, MasterCard, Discover, American Express. Note: cash and checks are not accepted.\r\n\r\nNo Oversize and Supersize Cars.\r\n\r\nWARNING: Breathing the air in this parking garage can expose you to chemicals including carbon monoxide and gasoline or diesel engine exhaust, which are known to the State of California to cause cancer and birth defects, or other reproductive harm. Do not stay in this area longer than necessary. For more information go to www.P65Warnings.ca.gov/parking.\r\n\r\nCovered parking is subject to availability and cannot be guaranteed at the time of arrival.",
+          "timezone": "America/Los_Angeles",
+          "site_url": "/p/los-angeles-parking/6151-w-century-blvd",
+          "rating_summary": {
+            "average_rating": 4.2,
+            "rating_count": 105
+          },
+          "entrances": [
+            {
+              "coordinates": [
+                33.94567694669231,
+                -118.39248892691104
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "position": 0,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814439/original/d1.png?1688168186",
+                  "width": 802,
+                  "height": 608
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814439/logo/d1.png?1688168186",
+                  "width": 132,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814439/gallery/d1.png?1688168187",
+                  "width": 800,
+                  "height": 606
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814439/gallery_thumb/d1.png?1688168187",
+                  "width": 100,
+                  "height": 76
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814439/search_thumb/d1.png?1688168187",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814439/res_ticket/d1.png?1688168187",
+                  "width": 300,
+                  "height": 227
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814439/hub_frontpage/d1.png?1688168187",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 1,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814445/original/d2.png?1688168191",
+                  "width": 800,
+                  "height": 603
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814445/logo/d2.png?1688168191",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814445/gallery/d2.png?1688168191",
+                  "width": 800,
+                  "height": 603
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814445/gallery_thumb/d2.png?1688168191",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814445/search_thumb/d2.png?1688168191",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814445/res_ticket/d2.png?1688168191",
+                  "width": 300,
+                  "height": 226
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814445/hub_frontpage/d2.png?1688168191",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 2,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814451/original/d3.png?1688168195",
+                  "width": 799,
+                  "height": 596
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814451/logo/d3.png?1688168195",
+                  "width": 134,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814451/gallery/d3.png?1688168195",
+                  "width": 800,
+                  "height": 597
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814451/gallery_thumb/d3.png?1688168195",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814451/search_thumb/d3.png?1688168195",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814451/res_ticket/d3.png?1688168195",
+                  "width": 300,
+                  "height": 224
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814451/hub_frontpage/d3.png?1688168195",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 3,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814397/original/c1.jpg.png?1688167731",
+                  "width": 804,
+                  "height": 605
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814397/logo/c1.jpg.png?1688167731",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814397/gallery/c1.jpg.png?1688167732",
+                  "width": 800,
+                  "height": 602
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814397/gallery_thumb/c1.jpg.png?1688167731",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814397/search_thumb/c1.jpg.png?1688167731",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814397/res_ticket/c1.jpg.png?1688167731",
+                  "width": 300,
+                  "height": 226
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814397/hub_frontpage/c1.jpg.png?1688167732",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 4,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814403/original/c2.jpg.png?1688167735",
+                  "width": 804,
+                  "height": 603
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814403/logo/c2.jpg.png?1688167735",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814403/gallery/c2.jpg.png?1688167736",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814403/gallery_thumb/c2.jpg.png?1688167735",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814403/search_thumb/c2.jpg.png?1688167735",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814403/res_ticket/c2.jpg.png?1688167735",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814403/hub_frontpage/c2.jpg.png?1688167736",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 5,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814409/original/c3.jpg.png?1688167739",
+                  "width": 799,
+                  "height": 814
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814409/logo/c3.jpg.png?1688167739",
+                  "width": 98,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814409/gallery/c3.jpg.png?1688167739",
+                  "width": 785,
+                  "height": 800
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814409/gallery_thumb/c3.jpg.png?1688167739",
+                  "width": 98,
+                  "height": 100
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814409/search_thumb/c3.jpg.png?1688167739",
+                  "width": 128,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814409/res_ticket/c3.jpg.png?1688167739",
+                  "width": 294,
+                  "height": 300
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814409/hub_frontpage/c3.jpg.png?1688167740",
+                  "width": 294,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 6,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814415/original/c4.jpg.png?1688167742",
+                  "width": 999,
+                  "height": 749
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814415/logo/c4.jpg.png?1688167743",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814415/gallery/c4.jpg.png?1688167743",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814415/gallery_thumb/c4.jpg.png?1688167743",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814415/search_thumb/c4.jpg.png?1688167743",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814415/res_ticket/c4.jpg.png?1688167743",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814415/hub_frontpage/c4.jpg.png?1688167743",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 7,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814421/original/c5.jpg.png?1688167746",
+                  "width": 1001,
+                  "height": 750
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814421/logo/c5.jpg.png?1688167746",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814421/gallery/c5.jpg.png?1688167747",
+                  "width": 800,
+                  "height": 599
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814421/gallery_thumb/c5.jpg.png?1688167746",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814421/search_thumb/c5.jpg.png?1688167747",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814421/res_ticket/c5.jpg.png?1688167747",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814421/hub_frontpage/c5.jpg.png?1688167747",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 8,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814427/original/c6.jpg.png?1688167750",
+                  "width": 835,
+                  "height": 750
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814427/logo/c6.jpg.png?1688167750",
+                  "width": 111,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814427/gallery/c6.jpg.png?1688167751",
+                  "width": 800,
+                  "height": 719
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814427/gallery_thumb/c6.jpg.png?1688167751",
+                  "width": 100,
+                  "height": 90
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814427/search_thumb/c6.jpg.png?1688167751",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814427/res_ticket/c6.jpg.png?1688167751",
+                  "width": 300,
+                  "height": 269
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/814427/hub_frontpage/c6.jpg.png?1688167751",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "/locations/10755"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=location_id:10755&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "pw:reviews": {
+              "href": "/locations/10755/reviews"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        "pw:venue": {
+          "id": 12,
+          "name": "LAX Airport",
+          "address1": "5400 W. Century Blvd.",
+          "city": "Los Angeles",
+          "state": "CA",
+          "postal_code": "90045",
+          "coordinates": [
+            33.94240029061568,
+            -118.40766429908399
+          ],
+          "timezone": "America/Los_Angeles",
+          "description": "<p>If you\u2019re looking for the perfect parking space at Los Angeles Airport, you\u2019re in luck. ParkWhiz has resources you need for booking and reserving parking at LAX.</p>\r\n\r\n<p>With over 56 million people passing through every year, Los Angeles Airport is the world's 7th busiest airport, according to the Airports Council International. Finding the best LAX parking space can be a challenge, and it's not unusual for hundreds of people to miss their flights every day trying to find a nearby parking spot on time. </p>\r\n\r\n<p>How can you avoid stress when trying to find your LAX parking? Here are some suggestions: </p>\r\n\r\n<p>Get a map of Los Angeles International Airport and locate the ins and outs of the airport complex. Use the map on this page to know the different roads leading to and from the airport and where the best LAX parking facilities are located. It's a huge area and a working knowledge of its layout could come in handy anytime. </p>\r\n\r\n<p>Reserve your parking space in advance. Rates at nearby garages are provided and you can easily compute how much your parking would cost at a particular parking facility. Compare prices to see which facility is the best for you. Once you've made your choice, reserve your space online.</p>\r\n\r\n<p>Be prepared for anything. Confirm your booking for the parking space on the day of your flight, and bring some cash or your credit card with you to cover unanticipated expenses on the way to the airport. Be on the lookout for news about the airport, traffic in the area, and weather changes on the day of your flight. </p>\r\n\r\n<p>By familiarizing yourself with the airport complex, securing your parking space in advance, and coming prepared for the unexpected, traveling through LAX can be smooth and hassle-free.</p>\r\n\r\n<p>Parking at other airports:</p>\r\n<p><a href=\"https://www.parkwhiz.com/oakland-airport-parking\">Oakland Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/sfo-airport-parking\">San Francisco Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/san-diego-airport-parking\">San Diego Airport</a></p>\r\n\r\n<p><a href=\"https://www.parkwhiz.com/seattle-tacoma-international-airport-parking/\">Seattle-Tacoma Airport</a></p>",
+          "venue_type": "Airport",
+          "website": "http://www.lawa.org/lax/",
+          "enhanced_airport": true,
+          "outline": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                -118.408745,
+                33.941498
+              ],
+              [
+                -118.408745,
+                33.943302
+              ],
+              [
+                -118.406586,
+                33.943302
+              ],
+              [
+                -118.406586,
+                33.941498
+              ],
+              [
+                -118.408745,
+                33.941498
+              ]
+            ]
+          },
+          "_links": {
+            "self": {
+              "href": "/venues/12"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=venue_id:12&start_time=2026-09-10T10:00:00-07:00&end_time=2026-09-13T18:00:00-07:00"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

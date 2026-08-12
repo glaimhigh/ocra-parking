@@ -1,0 +1,2504 @@
+{
+  "provider": "parkwhiz",
+  "airport": "ORD",
+  "window_start": "2026-09-10T10:00:00-05:00",
+  "window_end": "2026-09-13T18:00:00-05:00",
+  "url": "https://api.parkwhiz.com/v4/quotes/?q=venue_id:5&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00&fields=quote::default,quote:shared,location::default,location:timezone,location:address2,location:description,location:site_url,location:rating_summary",
+  "fetched_at": "2026-08-11T19:52:46+00:00",
+  "payload": [
+    {
+      "location_id": "15012",
+      "type": "offstreet",
+      "start_time": "2026-09-10T10:00:00.000-05:00",
+      "end_time": "2026-09-13T18:00:00.000-05:00",
+      "min_start": "2026-09-10T10:00:00.000-05:00",
+      "max_end": "2026-09-14T10:00:00.000-05:00",
+      "distance": {
+        "straight_line": {
+          "meters": 2060,
+          "feet": 6761
+        }
+      },
+      "purchase_options": [
+        {
+          "id": "977d03ef-8835-41e7-ba99-f13db7f32109",
+          "start_time": "2026-09-10T10:00:00.000-05:00",
+          "end_time": "2026-09-13T18:00:00.000-05:00",
+          "min_start": "2026-09-10T10:00:00.000-05:00",
+          "max_end": "2026-09-14T10:00:00.000-05:00",
+          "base_price": {
+            "USD": "84.00"
+          },
+          "price": {
+            "USD": "84.00"
+          },
+          "display": {
+            "price": "price"
+          },
+          "pricing_segments": [
+            {
+              "id": 4444934,
+              "start_time": "2026-09-10T10:00:00.000-05:00",
+              "end_time": "2026-09-13T18:00:00.000-05:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "required"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Scan parking pass at entry gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              },
+              {
+                "instructions": "Park in any space not marked \"Reserved\"",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "Upon departure, scan parking pass at exit gate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/83139/original/validation-icons-11.png?1481660866"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "\ud83d\udcb2\ud83d\udcb2 CUSTOMER IS RESPONSIBLE FOR ALL FEES CHARGED AS A RESULT OF EARLY ENTRY OR LATE DEPARTURE.\r\n\r\nParking in this garage is limited to visitors, employees, residents, and guests of this location."
+          ],
+          "amenities": [
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=15012&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      "seller_id": 874,
+      "quote_type": "transient",
+      "name": "",
+      "_embedded": {
+        "pw:location": {
+          "id": "15012",
+          "name": "Loews Chicago O'Hare Hotel Garage",
+          "address1": "5272 N. River Rd.",
+          "city": "Rosemont",
+          "state": "IL",
+          "country": "US",
+          "currency": "USD",
+          "postal_code": "60018",
+          "description": "Convenient and affordable parking at the Loews Chicago O'Hare Hotel in downtown Rosemont. Just a few blocks to the Rosemont Theatre, Rosemont Pinball Museum, and only a short walk to Donald E Stephens Convention Center. \r\n\r\n\r\n\ud83d\udcb2\ud83d\udcb2 CUSTOMER IS RESPONSIBLE FOR ALL FEES CHARGED AS A RESULT OF EARLY ENTRY OR LATE DEPARTURE.\r\n\r\nMax Vehicle Height: 6'11\"\r\n\r\nParking in this garage is limited to visitors, employees, residents, and guests of this location.",
+          "timezone": "America/Chicago",
+          "site_url": "/p/rosemont-parking/5272-n-river-rd",
+          "rating_summary": {
+            "average_rating": 4.654054054054054,
+            "rating_count": 185
+          },
+          "entrances": [
+            {
+              "coordinates": [
+                41.9739278,
+                -87.8624834
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "position": 0,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406589/original/5272_N._Des_Plaines_River_Rd_%288%29.png?1582919650",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406589/logo/5272_N._Des_Plaines_River_Rd_%288%29.png?1582919650",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406589/gallery/5272_N._Des_Plaines_River_Rd_%288%29.png?1582919650",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406589/gallery_thumb/5272_N._Des_Plaines_River_Rd_%288%29.png?1582919650",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406589/search_thumb/5272_N._Des_Plaines_River_Rd_%288%29.png?1582919650",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406589/res_ticket/5272_N._Des_Plaines_River_Rd_%288%29.png?1582919650",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406589/hub_frontpage/5272_N._Des_Plaines_River_Rd_%288%29.png?1582919650",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 1,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406517/original/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919534",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406517/logo/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919534",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406517/gallery/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919534",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406517/gallery_thumb/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919534",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406517/search_thumb/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919534",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406517/res_ticket/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919534",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406517/hub_frontpage/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919534",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 2,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406523/original/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919537",
+                  "width": 801,
+                  "height": 601
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406523/logo/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919537",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406523/gallery/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919537",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406523/gallery_thumb/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919537",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406523/search_thumb/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919537",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406523/res_ticket/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919537",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406523/hub_frontpage/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919537",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 3,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406529/original/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919541",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406529/logo/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919541",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406529/gallery/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919541",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406529/gallery_thumb/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919541",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406529/search_thumb/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919541",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406529/res_ticket/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919541",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406529/hub_frontpage/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919541",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 4,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406583/original/5272_N._Des_Plaines_River_Rd_%287%29.png?1582919647",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406583/logo/5272_N._Des_Plaines_River_Rd_%287%29.png?1582919647",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406583/gallery/5272_N._Des_Plaines_River_Rd_%287%29.png?1582919647",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406583/gallery_thumb/5272_N._Des_Plaines_River_Rd_%287%29.png?1582919647",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406583/search_thumb/5272_N._Des_Plaines_River_Rd_%287%29.png?1582919647",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406583/res_ticket/5272_N._Des_Plaines_River_Rd_%287%29.png?1582919647",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406583/hub_frontpage/5272_N._Des_Plaines_River_Rd_%287%29.png?1582919647",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 5,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406613/original/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919723",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406613/logo/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919723",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406613/gallery/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919723",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406613/gallery_thumb/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919723",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406613/search_thumb/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919723",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406613/res_ticket/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919723",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406613/hub_frontpage/5272_N._Des_Plaines_River_Rd_%282%29.png?1582919723",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 6,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406595/original/5272_N._Des_Plaines_River_Rd_%289%29.png?1582919654",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406595/logo/5272_N._Des_Plaines_River_Rd_%289%29.png?1582919654",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406595/gallery/5272_N._Des_Plaines_River_Rd_%289%29.png?1582919654",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406595/gallery_thumb/5272_N._Des_Plaines_River_Rd_%289%29.png?1582919654",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406595/search_thumb/5272_N._Des_Plaines_River_Rd_%289%29.png?1582919654",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406595/res_ticket/5272_N._Des_Plaines_River_Rd_%289%29.png?1582919654",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406595/hub_frontpage/5272_N._Des_Plaines_River_Rd_%289%29.png?1582919654",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 7,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406601/original/5272_N._Des_Plaines_River_Rd_%2810%29.png?1582919657",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406601/logo/5272_N._Des_Plaines_River_Rd_%2810%29.png?1582919657",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406601/gallery/5272_N._Des_Plaines_River_Rd_%2810%29.png?1582919657",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406601/gallery_thumb/5272_N._Des_Plaines_River_Rd_%2810%29.png?1582919657",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406601/search_thumb/5272_N._Des_Plaines_River_Rd_%2810%29.png?1582919657",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406601/res_ticket/5272_N._Des_Plaines_River_Rd_%2810%29.png?1582919657",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406601/hub_frontpage/5272_N._Des_Plaines_River_Rd_%2810%29.png?1582919657",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 8,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406535/original/5272_N._Des_Plaines_River_Rd_%2811%29.png?1582919614",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406535/logo/5272_N._Des_Plaines_River_Rd_%2811%29.png?1582919614",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406535/gallery/5272_N._Des_Plaines_River_Rd_%2811%29.png?1582919614",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406535/gallery_thumb/5272_N._Des_Plaines_River_Rd_%2811%29.png?1582919614",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406535/search_thumb/5272_N._Des_Plaines_River_Rd_%2811%29.png?1582919614",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406535/res_ticket/5272_N._Des_Plaines_River_Rd_%2811%29.png?1582919614",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406535/hub_frontpage/5272_N._Des_Plaines_River_Rd_%2811%29.png?1582919614",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 9,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406547/original/5272_N._Des_Plaines_River_Rd_%2812%29.png?1582919618",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406547/logo/5272_N._Des_Plaines_River_Rd_%2812%29.png?1582919618",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406547/gallery/5272_N._Des_Plaines_River_Rd_%2812%29.png?1582919618",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406547/gallery_thumb/5272_N._Des_Plaines_River_Rd_%2812%29.png?1582919618",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406547/search_thumb/5272_N._Des_Plaines_River_Rd_%2812%29.png?1582919618",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406547/res_ticket/5272_N._Des_Plaines_River_Rd_%2812%29.png?1582919618",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406547/hub_frontpage/5272_N._Des_Plaines_River_Rd_%2812%29.png?1582919618",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 10,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406631/original/5272_N._Des_Plaines_River_Rd_%285%29.png?1582919733",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406631/logo/5272_N._Des_Plaines_River_Rd_%285%29.png?1582919733",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406631/gallery/5272_N._Des_Plaines_River_Rd_%285%29.png?1582919733",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406631/gallery_thumb/5272_N._Des_Plaines_River_Rd_%285%29.png?1582919733",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406631/search_thumb/5272_N._Des_Plaines_River_Rd_%285%29.png?1582919733",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406631/res_ticket/5272_N._Des_Plaines_River_Rd_%285%29.png?1582919733",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406631/hub_frontpage/5272_N._Des_Plaines_River_Rd_%285%29.png?1582919733",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 11,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406625/original/5272_N._Des_Plaines_River_Rd_%284%29.png?1582919730",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406625/logo/5272_N._Des_Plaines_River_Rd_%284%29.png?1582919730",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406625/gallery/5272_N._Des_Plaines_River_Rd_%284%29.png?1582919730",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406625/gallery_thumb/5272_N._Des_Plaines_River_Rd_%284%29.png?1582919730",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406625/search_thumb/5272_N._Des_Plaines_River_Rd_%284%29.png?1582919730",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406625/res_ticket/5272_N._Des_Plaines_River_Rd_%284%29.png?1582919730",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406625/hub_frontpage/5272_N._Des_Plaines_River_Rd_%284%29.png?1582919730",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 12,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406619/original/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919726",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406619/logo/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919726",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406619/gallery/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919726",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406619/gallery_thumb/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919726",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406619/search_thumb/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919726",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406619/res_ticket/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919726",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406619/hub_frontpage/5272_N._Des_Plaines_River_Rd_%283%29.png?1582919726",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 13,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406577/original/5272_N._Des_Plaines_River_Rd_%286%29.png?1582919643",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406577/logo/5272_N._Des_Plaines_River_Rd_%286%29.png?1582919643",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406577/gallery/5272_N._Des_Plaines_River_Rd_%286%29.png?1582919643",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406577/gallery_thumb/5272_N._Des_Plaines_River_Rd_%286%29.png?1582919643",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406577/search_thumb/5272_N._Des_Plaines_River_Rd_%286%29.png?1582919643",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406577/res_ticket/5272_N._Des_Plaines_River_Rd_%286%29.png?1582919643",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406577/hub_frontpage/5272_N._Des_Plaines_River_Rd_%286%29.png?1582919643",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 14,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406607/original/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919720",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406607/logo/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919720",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406607/gallery/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919720",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406607/gallery_thumb/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919720",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406607/search_thumb/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919720",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406607/res_ticket/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919720",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/406607/hub_frontpage/5272_N._Des_Plaines_River_Rd_%281%29.png?1582919720",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "/locations/15012"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=location_id:15012&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "pw:reviews": {
+              "href": "/locations/15012/reviews"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        "pw:venue": {
+          "id": 5,
+          "name": "O'Hare Airport",
+          "address1": "10000 Bessie Coleman Dr",
+          "city": "Chicago",
+          "state": "IL",
+          "postal_code": "60666",
+          "coordinates": [
+            41.98056,
+            -87.885705
+          ],
+          "timezone": "America/Chicago",
+          "description": "<p>Need parking at the  largest passenger airport in the state of Illinois? Well you\u2019re in luck, ParkWhiz has got your back. </p>\r\n\r\n<p>The third busiest airport in the world, Chicago O\u2019Hare Airport (ORD) had more than 64 million passengers fly through in 2009.  Over 2,000 flights per day going to and from more than 100 U.S. and international destinations also make O\u2019Hare the world\u2019s second busiest airport in terms of aircraft movement. Before 2007, it was voted \u201cBest Airport in North America\u201d for a decade by two top travel magazines.</p>\r\n\r\n<p>Several O\u2019Hare airport parking options are available to passengers via the City of Chicago Department of Aviation (CDA) which run the airport. A variety of parking including, hourly, daily, economy, and valet parking options are available. You can also park off-site at a private off-airport parking facility that\u2019s only a short distance from the airport. In addition, many ORD airport hotels have their own parking or \u2018park, sleep, and fly\u2019 services available to ORD passengers.</p>\r\n\r\n<p>With so many options, finding the perfect O\u2019Hare parking option can be tough. Don\u2019t fret! Here are a few  tricks and tips to help you find the best option for you on this page:</p>\r\n\r\n<p>Compare and check ORD parking rates. ParkWhiz makes this easy, just put in your arrival and departure dates and times into the timepicker at the top of the page. Once you\u2019ve set your timeframe, the map will automatically show you all of the parking options available, with details and pictures to the left. Get the best available rate by comparing all locations at once.</p>\r\n\r\n<p>Choose your ORD parking facility. With everything on one page, it\u2019s easy to pick the best deal at the most convenient parking garage or lot. Click the location details to see the ins and outs of shuttle drop-off, pick up, and the facility\u2019s amenities. </p>\r\n\r\n<p>Reserve your parking space. Once you\u2019ve made a choice, click the \u201cbook now\u201d button to reserved your parking. Wasn\u2019t that easy? You\u2019re all set and ready to go with an ORD airport parking space.</p>\r\n\r\n<p>Parking at other airports:</p>\r\n<a href=\"https://www.parkwhiz.com/chicago-midway-airport-parking\">Midway Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/cleveland-airport-parking/\">Cleveland Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/detroit-metropolitan-wayne-county-airport-parking\"> Detroit Airport Parking</a>\r\n\r\n<p><a href=\"http://www.parkwhiz.com/p/chicago-parking/\">Chicago Parking</a> near other popular destinations:</p>\r\n\r\n<ul>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Soldier Field\" href=\"http://www.parkwhiz.com/soldier-field-parking/\">Soldier Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | United Center\" href=\"http://www.parkwhiz.com/united-center-parking/\">United Center</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Guaranteed Rate Field\" href=\"http://www.parkwhiz.com/us-cellular-field-parking/\">Guaranteed Rate Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Wrigley Field\" href=\"http://www.parkwhiz.com/wrigley-field-parking/\">Wrigley Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Merchandise Mart\" href=\"http://www.parkwhiz.com/merchandise-mart-parking/\">Merchandise Mart</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | McCormick Place\" href=\"http://www.parkwhiz.com/mccormick-place-parking/\">McCormick Place</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Chicago Midway Airport\" href=\"http://www.parkwhiz.com/chicago-midway-airport-parking/\">Chicago Midway Airport</a></li>\r\n</ul>",
+          "venue_type": "Airport",
+          "website": "http://www.ohare-airport.org",
+          "enhanced_airport": true,
+          "outline": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                -87.88691,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.97966
+              ]
+            ]
+          },
+          "_links": {
+            "self": {
+              "href": "/venues/5"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=venue_id:5&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "location_id": "59363",
+      "type": "offstreet",
+      "start_time": "2026-09-10T10:00:00.000-05:00",
+      "end_time": "2026-09-13T18:00:00.000-05:00",
+      "min_start": "2026-09-10T10:00:00.000-05:00",
+      "max_end": "2026-09-14T10:00:00.000-05:00",
+      "distance": {
+        "straight_line": {
+          "meters": 2365,
+          "feet": 7761
+        }
+      },
+      "purchase_options": [
+        {
+          "id": "12e3ef27-6258-413a-b6dd-dc07f4aedae7",
+          "start_time": "2026-09-10T10:00:00.000-05:00",
+          "end_time": "2026-09-13T18:00:00.000-05:00",
+          "min_start": "2026-09-10T10:00:00.000-05:00",
+          "max_end": "2026-09-14T10:00:00.000-05:00",
+          "base_price": {
+            "USD": "65.96"
+          },
+          "price": {
+            "USD": "84.61"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "18.65"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 6307974,
+              "start_time": "2026-09-10T10:00:00.000-05:00",
+              "end_time": "2026-09-13T18:00:00.000-05:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "shuttle": true,
+          "name": "Self Uncovered",
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "hidden"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Pull a ticket at the garage entrance then proceed to entrance of the hotel",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77173/original/validation-icons-25.png?1453405554"
+                }
+              },
+              {
+                "instructions": "Show parking pass and garage ticket to hotel valet in exchange for an exit ticket",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77185/original/validation-icons-24.png?1453405560"
+                }
+              },
+              {
+                "instructions": "Park in any spot not marked \"Reserved\"",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "Upon return, insert the validated ticket to exit.",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77179/original/validation-icons-26.png?1453405557"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "Note: Do not use the parking garage on the right-hand side of Bryn Mawr, as it is not affiliated with the hotel."
+          ],
+          "amenities": [
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "pickup_instructions": "Scan your reservation QR code again at the exit. The gate will open and you're free to go!",
+          "dropoff_instructions": "Scan your QR Code in the glass window of the white box at the entrance. This will trigger the gate to open.\n\nYou may park anywhere that isn't marked \"Reserved\"\n\nTake advantage of complimentary and continuous 24-hour shuttle service to and from O\u2019Hare International Airport. Catch the shuttle from the hotel\u2019s front entrance. Hours: Approximately every 15 minutes between 4am-12am and approximately every 30 minutes between 12am-4am.  https://trackmyshuttle.com/a/9300",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=59363&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      "seller_id": 6197,
+      "quote_type": "transient",
+      "name": "",
+      "_embedded": {
+        "pw:location": {
+          "id": "59363",
+          "name": "Hyatt Regency O\u2019Hare Airport Lot",
+          "address1": "9300 Bryn Mawr Ave.",
+          "city": "Rosemont",
+          "state": "IL",
+          "country": "US",
+          "currency": "USD",
+          "postal_code": "60018",
+          "description": "Convenient and spacious open-air lot at the Hyatt Regency O'Hare Chicago situated in downtown Rosemont. perfect for visiting Chicago O'Hare International Airport.\r\n\r\nShuttle runs 24 hrs. every 15 minutes on demand.",
+          "timezone": "America/Chicago",
+          "site_url": "/p/rosemont-parking/9300-bryn-mawr-ave",
+          "rating_summary": {
+            "average_rating": 4.571428571428571,
+            "rating_count": 14
+          },
+          "entrances": [
+            {
+              "coordinates": [
+                41.9807860878982,
+                -87.85716176033021
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "position": 0,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1006551/original/Hyatt-Regency-OHare-P206-Exterior.16x9.png?1766772078",
+                  "width": 1920,
+                  "height": 1080
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1006551/logo/Hyatt-Regency-OHare-P206-Exterior.16x9.png?1766772078",
+                  "width": 150,
+                  "height": 84
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1006551/gallery/Hyatt-Regency-OHare-P206-Exterior.16x9.png?1766772078",
+                  "width": 800,
+                  "height": 450
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1006551/gallery_thumb/Hyatt-Regency-OHare-P206-Exterior.16x9.png?1766772078",
+                  "width": 100,
+                  "height": 56
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1006551/search_thumb/Hyatt-Regency-OHare-P206-Exterior.16x9.png?1766772078",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1006551/res_ticket/Hyatt-Regency-OHare-P206-Exterior.16x9.png?1766772078",
+                  "width": 300,
+                  "height": 169
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1006551/hub_frontpage/Hyatt-Regency-OHare-P206-Exterior.16x9.png?1766772078",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 1,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920522/original/9300_Bryn_Mawr_Ave.png?1734624690",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920522/logo/9300_Bryn_Mawr_Ave.png?1734624690",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920522/gallery/9300_Bryn_Mawr_Ave.png?1734624691",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920522/gallery_thumb/9300_Bryn_Mawr_Ave.png?1734624690",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920522/search_thumb/9300_Bryn_Mawr_Ave.png?1734624690",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920522/res_ticket/9300_Bryn_Mawr_Ave.png?1734624691",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920522/hub_frontpage/9300_Bryn_Mawr_Ave.png?1734624691",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 2,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920528/original/9300_Bryn_Mawr_Ave2.png?1734624693",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920528/logo/9300_Bryn_Mawr_Ave2.png?1734624694",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920528/gallery/9300_Bryn_Mawr_Ave2.png?1734624694",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920528/gallery_thumb/9300_Bryn_Mawr_Ave2.png?1734624694",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920528/search_thumb/9300_Bryn_Mawr_Ave2.png?1734624694",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920528/res_ticket/9300_Bryn_Mawr_Ave2.png?1734624694",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920528/hub_frontpage/9300_Bryn_Mawr_Ave2.png?1734624694",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 3,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920516/original/9300_Bryn_Mawr_Ave1.png?1734624687",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920516/logo/9300_Bryn_Mawr_Ave1.png?1734624687",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920516/gallery/9300_Bryn_Mawr_Ave1.png?1734624688",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920516/gallery_thumb/9300_Bryn_Mawr_Ave1.png?1734624687",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920516/search_thumb/9300_Bryn_Mawr_Ave1.png?1734624687",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920516/res_ticket/9300_Bryn_Mawr_Ave1.png?1734624687",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/920516/hub_frontpage/9300_Bryn_Mawr_Ave1.png?1734624688",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "/locations/59363"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=location_id:59363&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "pw:reviews": {
+              "href": "/locations/59363/reviews"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        "pw:venue": {
+          "id": 5,
+          "name": "O'Hare Airport",
+          "address1": "10000 Bessie Coleman Dr",
+          "city": "Chicago",
+          "state": "IL",
+          "postal_code": "60666",
+          "coordinates": [
+            41.98056,
+            -87.885705
+          ],
+          "timezone": "America/Chicago",
+          "description": "<p>Need parking at the  largest passenger airport in the state of Illinois? Well you\u2019re in luck, ParkWhiz has got your back. </p>\r\n\r\n<p>The third busiest airport in the world, Chicago O\u2019Hare Airport (ORD) had more than 64 million passengers fly through in 2009.  Over 2,000 flights per day going to and from more than 100 U.S. and international destinations also make O\u2019Hare the world\u2019s second busiest airport in terms of aircraft movement. Before 2007, it was voted \u201cBest Airport in North America\u201d for a decade by two top travel magazines.</p>\r\n\r\n<p>Several O\u2019Hare airport parking options are available to passengers via the City of Chicago Department of Aviation (CDA) which run the airport. A variety of parking including, hourly, daily, economy, and valet parking options are available. You can also park off-site at a private off-airport parking facility that\u2019s only a short distance from the airport. In addition, many ORD airport hotels have their own parking or \u2018park, sleep, and fly\u2019 services available to ORD passengers.</p>\r\n\r\n<p>With so many options, finding the perfect O\u2019Hare parking option can be tough. Don\u2019t fret! Here are a few  tricks and tips to help you find the best option for you on this page:</p>\r\n\r\n<p>Compare and check ORD parking rates. ParkWhiz makes this easy, just put in your arrival and departure dates and times into the timepicker at the top of the page. Once you\u2019ve set your timeframe, the map will automatically show you all of the parking options available, with details and pictures to the left. Get the best available rate by comparing all locations at once.</p>\r\n\r\n<p>Choose your ORD parking facility. With everything on one page, it\u2019s easy to pick the best deal at the most convenient parking garage or lot. Click the location details to see the ins and outs of shuttle drop-off, pick up, and the facility\u2019s amenities. </p>\r\n\r\n<p>Reserve your parking space. Once you\u2019ve made a choice, click the \u201cbook now\u201d button to reserved your parking. Wasn\u2019t that easy? You\u2019re all set and ready to go with an ORD airport parking space.</p>\r\n\r\n<p>Parking at other airports:</p>\r\n<a href=\"https://www.parkwhiz.com/chicago-midway-airport-parking\">Midway Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/cleveland-airport-parking/\">Cleveland Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/detroit-metropolitan-wayne-county-airport-parking\"> Detroit Airport Parking</a>\r\n\r\n<p><a href=\"http://www.parkwhiz.com/p/chicago-parking/\">Chicago Parking</a> near other popular destinations:</p>\r\n\r\n<ul>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Soldier Field\" href=\"http://www.parkwhiz.com/soldier-field-parking/\">Soldier Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | United Center\" href=\"http://www.parkwhiz.com/united-center-parking/\">United Center</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Guaranteed Rate Field\" href=\"http://www.parkwhiz.com/us-cellular-field-parking/\">Guaranteed Rate Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Wrigley Field\" href=\"http://www.parkwhiz.com/wrigley-field-parking/\">Wrigley Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Merchandise Mart\" href=\"http://www.parkwhiz.com/merchandise-mart-parking/\">Merchandise Mart</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | McCormick Place\" href=\"http://www.parkwhiz.com/mccormick-place-parking/\">McCormick Place</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Chicago Midway Airport\" href=\"http://www.parkwhiz.com/chicago-midway-airport-parking/\">Chicago Midway Airport</a></li>\r\n</ul>",
+          "venue_type": "Airport",
+          "website": "http://www.ohare-airport.org",
+          "enhanced_airport": true,
+          "outline": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                -87.88691,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.97966
+              ]
+            ]
+          },
+          "_links": {
+            "self": {
+              "href": "/venues/5"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=venue_id:5&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "location_id": "2162",
+      "type": "offstreet",
+      "start_time": "2026-09-10T10:00:00.000-05:00",
+      "end_time": "2026-09-13T18:00:00.000-05:00",
+      "min_start": "2026-09-10T10:00:00.000-05:00",
+      "max_end": "2026-09-14T10:00:00.000-05:00",
+      "distance": {
+        "straight_line": {
+          "meters": 2374,
+          "feet": 7791
+        }
+      },
+      "purchase_options": [
+        {
+          "id": "1529f1c3-9a43-444d-a4df-4bbb3eefba21",
+          "start_time": "2026-09-10T10:00:00.000-05:00",
+          "end_time": "2026-09-13T18:00:00.000-05:00",
+          "min_start": "2026-09-10T10:00:00.000-05:00",
+          "max_end": "2026-09-14T10:00:00.000-05:00",
+          "base_price": {
+            "USD": "142.00"
+          },
+          "price": {
+            "USD": "156.20"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "14.20"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 7935233,
+              "start_time": "2026-09-10T10:00:00.000-05:00",
+              "end_time": "2026-09-13T18:00:00.000-05:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "optional"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Park in any spot not marked \"Reserved\" ",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "No need to speak to an attendant; your parking pass is validated by your license plate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77167/original/validation-icons-30.png?1453405551"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "This location offers a shuttle service to and from the O'Hare Airport every 30 minutes from 5 AM to 11 PM."
+          ],
+          "amenities": [
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=2162&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      "seller_id": 459,
+      "quote_type": "transient",
+      "name": "",
+      "_embedded": {
+        "pw:location": {
+          "id": "2162",
+          "name": "Marriott Suites  O'Hare ORD",
+          "address1": "6155 N. River Rd.",
+          "city": "Rosemont",
+          "state": "IL",
+          "country": "US",
+          "currency": "USD",
+          "postal_code": "60018",
+          "description": "Popular and secure airport parking at the Marriott Suites O'Hare in Riverway.  Offers shuttle service to and from the O'Hare Airport every 30 minutes from 5 AM to 11 PM.",
+          "timezone": "America/Chicago",
+          "site_url": "/p/rosemont-parking/6155-n-river-rd",
+          "rating_summary": {
+            "average_rating": 4.668539325842697,
+            "rating_count": 356
+          },
+          "entrances": [
+            {
+              "coordinates": [
+                41.98923058449169,
+                -87.85950884219348
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "position": 7,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938936/original/Ohare_1.png?1742831879",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938936/logo/Ohare_1.png?1742831879",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938936/gallery/Ohare_1.png?1742831879",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938936/gallery_thumb/Ohare_1.png?1742831879",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938936/search_thumb/Ohare_1.png?1742831879",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938936/res_ticket/Ohare_1.png?1742831879",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938936/hub_frontpage/Ohare_1.png?1742831879",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 8,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938942/original/Ohare_2.png?1742831881",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938942/logo/Ohare_2.png?1742831882",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938942/gallery/Ohare_2.png?1742831882",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938942/gallery_thumb/Ohare_2.png?1742831882",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938942/search_thumb/Ohare_2.png?1742831882",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938942/res_ticket/Ohare_2.png?1742831882",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938942/hub_frontpage/Ohare_2.png?1742831882",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 9,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938948/original/Ohare_3.png?1742831885",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938948/logo/Ohare_3.png?1742831885",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938948/gallery/Ohare_3.png?1742831885",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938948/gallery_thumb/Ohare_3.png?1742831885",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938948/search_thumb/Ohare_3.png?1742831885",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938948/res_ticket/Ohare_3.png?1742831885",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938948/hub_frontpage/Ohare_3.png?1742831885",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 10,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938954/original/Ohare_4.png?1742831888",
+                  "width": 800,
+                  "height": 600
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938954/logo/Ohare_4.png?1742831888",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938954/gallery/Ohare_4.png?1742831888",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938954/gallery_thumb/Ohare_4.png?1742831888",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938954/search_thumb/Ohare_4.png?1742831888",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938954/res_ticket/Ohare_4.png?1742831888",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/938954/hub_frontpage/Ohare_4.png?1742831889",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "/locations/2162"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=location_id:2162&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "pw:reviews": {
+              "href": "/locations/2162/reviews"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        "pw:venue": {
+          "id": 5,
+          "name": "O'Hare Airport",
+          "address1": "10000 Bessie Coleman Dr",
+          "city": "Chicago",
+          "state": "IL",
+          "postal_code": "60666",
+          "coordinates": [
+            41.98056,
+            -87.885705
+          ],
+          "timezone": "America/Chicago",
+          "description": "<p>Need parking at the  largest passenger airport in the state of Illinois? Well you\u2019re in luck, ParkWhiz has got your back. </p>\r\n\r\n<p>The third busiest airport in the world, Chicago O\u2019Hare Airport (ORD) had more than 64 million passengers fly through in 2009.  Over 2,000 flights per day going to and from more than 100 U.S. and international destinations also make O\u2019Hare the world\u2019s second busiest airport in terms of aircraft movement. Before 2007, it was voted \u201cBest Airport in North America\u201d for a decade by two top travel magazines.</p>\r\n\r\n<p>Several O\u2019Hare airport parking options are available to passengers via the City of Chicago Department of Aviation (CDA) which run the airport. A variety of parking including, hourly, daily, economy, and valet parking options are available. You can also park off-site at a private off-airport parking facility that\u2019s only a short distance from the airport. In addition, many ORD airport hotels have their own parking or \u2018park, sleep, and fly\u2019 services available to ORD passengers.</p>\r\n\r\n<p>With so many options, finding the perfect O\u2019Hare parking option can be tough. Don\u2019t fret! Here are a few  tricks and tips to help you find the best option for you on this page:</p>\r\n\r\n<p>Compare and check ORD parking rates. ParkWhiz makes this easy, just put in your arrival and departure dates and times into the timepicker at the top of the page. Once you\u2019ve set your timeframe, the map will automatically show you all of the parking options available, with details and pictures to the left. Get the best available rate by comparing all locations at once.</p>\r\n\r\n<p>Choose your ORD parking facility. With everything on one page, it\u2019s easy to pick the best deal at the most convenient parking garage or lot. Click the location details to see the ins and outs of shuttle drop-off, pick up, and the facility\u2019s amenities. </p>\r\n\r\n<p>Reserve your parking space. Once you\u2019ve made a choice, click the \u201cbook now\u201d button to reserved your parking. Wasn\u2019t that easy? You\u2019re all set and ready to go with an ORD airport parking space.</p>\r\n\r\n<p>Parking at other airports:</p>\r\n<a href=\"https://www.parkwhiz.com/chicago-midway-airport-parking\">Midway Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/cleveland-airport-parking/\">Cleveland Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/detroit-metropolitan-wayne-county-airport-parking\"> Detroit Airport Parking</a>\r\n\r\n<p><a href=\"http://www.parkwhiz.com/p/chicago-parking/\">Chicago Parking</a> near other popular destinations:</p>\r\n\r\n<ul>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Soldier Field\" href=\"http://www.parkwhiz.com/soldier-field-parking/\">Soldier Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | United Center\" href=\"http://www.parkwhiz.com/united-center-parking/\">United Center</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Guaranteed Rate Field\" href=\"http://www.parkwhiz.com/us-cellular-field-parking/\">Guaranteed Rate Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Wrigley Field\" href=\"http://www.parkwhiz.com/wrigley-field-parking/\">Wrigley Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Merchandise Mart\" href=\"http://www.parkwhiz.com/merchandise-mart-parking/\">Merchandise Mart</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | McCormick Place\" href=\"http://www.parkwhiz.com/mccormick-place-parking/\">McCormick Place</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Chicago Midway Airport\" href=\"http://www.parkwhiz.com/chicago-midway-airport-parking/\">Chicago Midway Airport</a></li>\r\n</ul>",
+          "venue_type": "Airport",
+          "website": "http://www.ohare-airport.org",
+          "enhanced_airport": true,
+          "outline": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                -87.88691,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.97966
+              ]
+            ]
+          },
+          "_links": {
+            "self": {
+              "href": "/venues/5"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=venue_id:5&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    {
+      "location_id": "65345",
+      "type": "offstreet",
+      "start_time": "2026-09-10T10:00:00.000-05:00",
+      "end_time": "2026-09-13T18:00:00.000-05:00",
+      "min_start": "2026-09-10T10:00:00.000-05:00",
+      "max_end": "2026-09-14T10:00:00.000-05:00",
+      "distance": {
+        "straight_line": {
+          "meters": 2950,
+          "feet": 9679
+        }
+      },
+      "purchase_options": [
+        {
+          "id": "aef45b43-c87a-4857-9d2b-78632697fa9b",
+          "start_time": "2026-09-10T10:00:00.000-05:00",
+          "end_time": "2026-09-13T18:00:00.000-05:00",
+          "min_start": "2026-09-10T10:00:00.000-05:00",
+          "max_end": "2026-09-14T10:00:00.000-05:00",
+          "base_price": {
+            "USD": "84.00"
+          },
+          "price": {
+            "USD": "92.40"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "8.40"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 7861588,
+              "start_time": "2026-09-10T10:00:00.000-05:00",
+              "end_time": "2026-09-13T18:00:00.000-05:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "shuttle": true,
+          "name": "Self Rooftop",
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "optional"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Park in any spot not marked \"Reserved\" ",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "No need to speak to an attendant; your parking pass is validated by your license plate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77167/original/validation-icons-30.png?1453405551"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "This location offers shuttle service:</br>\r\nTO Airport: every 7\u201312 minutes\r\n\r\nFROM Airport:</br>\r\nDomestic terminals: Loop service during peak hours; on-demand between 12:00 AM and 8:00 AM.</br>\r\nInternational terminal (T5): On-demand at all times."
+          ],
+          "amenities": [
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "pickup_instructions": "(Airport Pickup Zones)\nDomestic Terminals (1, 2, & 3) Centralized Pick-Up: Shuttles are centralized at Terminal 2. Customers should head to the Terminal 2 lower level (Baggage Claim), exit through Door 2C, and walk to the middle curb (look right for the PreFlight bus).\n\nFrom Terminal 1: Exit Door 1F (by Baggage Claim 1) and walk right to the Terminal 2 middle curb. (Passengers with no checked bags can alternatively walk inside security directly to Terminal 2).\n\nFrom Terminal 2: Walk straight out of Door 2C to the middle curb.\n\nFrom Terminal 3: Exit Door 3A (farthest left door) and walk left toward the Terminal 2 middle curb.\n\nInternational Terminal (5) Pick-Up: Upon clearing customs, proceed to the lower level outer curb and wait outside Door 5E.\n\nOvernight & International On-Demand Service: Shuttles run on a loop during peak hours. However, a shuttle must be explicitly requested between Midnight and 8:00 AM (for domestic terminals) and at all times for the International Terminal (Terminal 5). Customers must call or text with their terminal number and passenger count:\n\nCall: 847.678.9234\n\nText: 224.330.8402\n\n---\n\nChecking Out (Manual Cashier Checkout)\nBecause the automated exit scanners are currently offline, customers must clear their stay manually before trying to drive out of the facility:\n\nVisit Cashier Desk: Prior to heading to their vehicle, customers must visit the cashier desk located in the 1st-floor main lobby.\n\nPresent Credentials: Present the physical entry ticket pulled at arrival alongside their printed or digital reservation receipt\n\nOverage Fees: The cashier will manually validate the transaction. Preflight Chicago is completely cashless; if a stay extends past the prepaid reservation window, any overage balance must be paid at the desk via credit or debit card only (cash is not accepted).",
+          "dropoff_instructions": "Step 1 (Entry): There are no barcodes scanned at entry. Customers must pull a physical paper ticket at the entrance gate and safely retain it for their return.\n\nStep 2 (Parking Sections):\n\nRooftop (Uncovered): Drive up to the Rooftop / Level 4 and park in any space not marked as \"Reserved\".\n\nPremium Covered: Park in any open space on the 1st Floor.\n\nEconomy Covered: Drive up the ramp to the 2nd or 3rd floor. Upon reaching the interior gate at the top of the ramp, insert the pulled entry ticket to open the barrier and park in any open space.\n\nStep 3 (Shuttle Boarding): Customers walk to the nearest elevator lobby, take it down to the 1st-floor main lobby, and board the shuttle. Shuttles run continuously every 7\u201312 minutes, 24/7. Drivers will hand out a red reminder slip to passengers for their return.",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=65345&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        {
+          "id": "63f94e5d-4a55-47b5-ad70-acb5ca642240",
+          "start_time": "2026-09-10T10:00:00.000-05:00",
+          "end_time": "2026-09-13T18:00:00.000-05:00",
+          "min_start": "2026-09-10T10:00:00.000-05:00",
+          "max_end": "2026-09-14T10:00:00.000-05:00",
+          "base_price": {
+            "USD": "96.00"
+          },
+          "price": {
+            "USD": "105.60"
+          },
+          "display": {
+            "price": "price"
+          },
+          "fees": [
+            {
+              "price": {
+                "USD": "9.60"
+              },
+              "type": "convenience_fee",
+              "label": "Service Fee",
+              "parent_category": "Service Fee",
+              "description": "This fee helps us run our platform, as well as partner with more locations to provide a better parking experience."
+            }
+          ],
+          "pricing_segments": [
+            {
+              "id": 7861587,
+              "start_time": "2026-09-10T10:00:00.000-05:00",
+              "end_time": "2026-09-13T18:00:00.000-05:00",
+              "event": {},
+              "space_availability": {
+                "status": "available"
+              },
+              "pricing_type": "TransientPricing"
+            }
+          ],
+          "shuttle": true,
+          "name": "Self Covered",
+          "space_availability": {
+            "status": "available"
+          },
+          "validation": {
+            "require_license_plate": true,
+            "display": {
+              "scan_code": "optional"
+            },
+            "validation_steps": [
+              {
+                "instructions": "Park in any spot not marked \"Reserved\" ",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77149/original/validation-icons-28.png?1453405541"
+                }
+              },
+              {
+                "instructions": "No need to speak to an attendant; your parking pass is validated by your license plate",
+                "icon": {
+                  "path": "https://d2uqqhmijd5j2z.cloudfront.net/files/77167/original/validation-icons-30.png?1453405551"
+                }
+              }
+            ]
+          },
+          "cancellable_status": {
+            "cancellable_now": true,
+            "code": "cancellable_until_start_time",
+            "message": "Anytime Cancellation: Cancel this booking for free up until the start time"
+          },
+          "disclaimers": [
+            "This location offers shuttle service:</br>\r\nTO Airport: every 7\u201312 minutes\r\n\r\nFROM Airport:</br>\r\nDomestic terminals: Loop service during peak hours; on-demand between 12:00 AM and 8:00 AM.</br>\r\nInternational terminal (T5): On-demand at all times."
+          ],
+          "amenities": [
+            {
+              "name": "Attended",
+              "key": "attended",
+              "description": "Attended",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Covered",
+              "key": "indoor",
+              "description": "Covered",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Security",
+              "key": "security",
+              "description": "Security",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Restrooms",
+              "key": "restrooms",
+              "description": "Restrooms",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Unobstructed",
+              "key": "unobstructed",
+              "description": "Guaranteed to be unobstructed",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Accessible",
+              "key": "handicap",
+              "description": "Accessible",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Electric Car Charging",
+              "key": "vehicle_charging",
+              "description": "Electric Car Charging",
+              "enabled": true,
+              "visible": true
+            },
+            {
+              "name": "Valet",
+              "key": "valet",
+              "description": "Valet",
+              "enabled": false,
+              "visible": false
+            },
+            {
+              "name": "Reentry Allowed",
+              "key": "reentry",
+              "description": "Reentry allowed",
+              "enabled": false,
+              "visible": true
+            },
+            {
+              "name": "Printed Pass",
+              "key": "printed_pass",
+              "description": "Printed pass",
+              "enabled": false,
+              "visible": false
+            }
+          ],
+          "price_advisory": "None",
+          "pickup_instructions": "(Airport Pickup Zones)\nDomestic Terminals (1, 2, & 3) Centralized Pick-Up: Shuttles are centralized at Terminal 2. Customers should head to the Terminal 2 lower level (Baggage Claim), exit through Door 2C, and walk to the middle curb (look right for the PreFlight bus).\n\nFrom Terminal 1: Exit Door 1F (by Baggage Claim 1) and walk right to the Terminal 2 middle curb. (Passengers with no checked bags can alternatively walk inside security directly to Terminal 2).\n\nFrom Terminal 2: Walk straight out of Door 2C to the middle curb.\n\nFrom Terminal 3: Exit Door 3A (farthest left door) and walk left toward the Terminal 2 middle curb.\n\nInternational Terminal (5) Pick-Up: Upon clearing customs, proceed to the lower level outer curb and wait outside Door 5E.\n\nOvernight & International On-Demand Service: Shuttles run on a loop during peak hours. However, a shuttle must be explicitly requested between Midnight and 8:00 AM (for domestic terminals) and at all times for the International Terminal (Terminal 5). Customers must call or text with their terminal number and passenger count:\n\nCall: 847.678.9234\n\nText: 224.330.8402\n\n---\n\nChecking Out (Manual Cashier Checkout)\nBecause the automated exit scanners are currently offline, customers must clear their stay manually before trying to drive out of the facility:\n\nVisit Cashier Desk: Prior to heading to their vehicle, customers must visit the cashier desk located in the 1st-floor main lobby.\n\nPresent Credentials: Present the physical entry ticket pulled at arrival alongside their printed or digital reservation receipt\n\nOverage Fees: The cashier will manually validate the transaction. Preflight Chicago is completely cashless; if a stay extends past the prepaid reservation window, any overage balance must be paid at the desk via credit or debit card only (cash is not accepted).",
+          "dropoff_instructions": "Step 1 (Entry): There are no barcodes scanned at entry. Customers must pull a physical paper ticket at the entrance gate and safely retain it for their return.\n\nStep 2 (Parking Sections):\n\nRooftop (Uncovered): Drive up to the Rooftop / Level 4 and park in any space not marked as \"Reserved\".\n\nPremium Covered: Park in any open space on the 1st Floor.\n\nEconomy Covered: Drive up the ramp to the 2nd or 3rd floor. Upon reaching the interior gate at the top of the ramp, insert the pulled entry ticket to open the barrier and park in any open space.\n\nStep 3 (Shuttle Boarding): Customers walk to the nearest elevator lobby, take it down to the 1st-floor main lobby, and board the shuttle. Shuttles run continuously every 7\u201312 minutes, 24/7. Drivers will hand out a red reminder slip to passengers for their return.",
+          "_links": {
+            "site:purchase": {
+              "href": "/find_and_book/?location_id=65345&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "curies": [
+              {
+                "name": "site",
+                "href": "https://www.parkwhiz.com/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      ],
+      "seller_id": 2284,
+      "quote_type": "transient",
+      "name": "",
+      "_embedded": {
+        "pw:location": {
+          "id": "65345",
+          "name": "PreFlight Airport Parking Garage ORD",
+          "address1": "4155 Mannheim Rd.",
+          "city": "Schiller Park",
+          "state": "IL",
+          "country": "US",
+          "currency": "USD",
+          "postal_code": "60176",
+          "description": "Convenient and spacious airport multilevel parking garage in Schiller Park. Perfect parking when traveling via Chicago O'Hare International Airport.\r\n\r\nMax Vehicle Height: 9'10\"\r\n\r\nThis location offers shuttle service:</br>\r\nTO Airport: every 7\u201312 minutes\r\n\r\nFROM Airport:</br>\r\nDomestic terminals: Loop service during peak hours; on-demand between 12:00 AM and 8:00 AM.</br>\r\nInternational terminal (T5): On-demand at all times.",
+          "timezone": "America/Chicago",
+          "site_url": "/p/schiller-park-parking/4155-mannheim-rd",
+          "rating_summary": {
+            "average_rating": 0,
+            "rating_count": 0
+          },
+          "entrances": [
+            {
+              "coordinates": [
+                41.95402264821563,
+                -87.88415014743806
+              ]
+            }
+          ],
+          "photos": [
+            {
+              "position": 0,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040397/original/PreFlight_Airport_Parking_Garage_ORD1.png?1781720443",
+                  "width": 805,
+                  "height": 606
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040397/logo/PreFlight_Airport_Parking_Garage_ORD1.png?1781720443",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040397/gallery/PreFlight_Airport_Parking_Garage_ORD1.png?1781720443",
+                  "width": 800,
+                  "height": 602
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040397/gallery_thumb/PreFlight_Airport_Parking_Garage_ORD1.png?1781720443",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040397/search_thumb/PreFlight_Airport_Parking_Garage_ORD1.png?1781720443",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040397/res_ticket/PreFlight_Airport_Parking_Garage_ORD1.png?1781720443",
+                  "width": 300,
+                  "height": 226
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040397/hub_frontpage/PreFlight_Airport_Parking_Garage_ORD1.png?1781720444",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 1,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040403/original/PreFlight_Airport_Parking_Garage_ORD2.png?1781720446",
+                  "width": 803,
+                  "height": 603
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040403/logo/PreFlight_Airport_Parking_Garage_ORD2.png?1781720446",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040403/gallery/PreFlight_Airport_Parking_Garage_ORD2.png?1781720446",
+                  "width": 800,
+                  "height": 601
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040403/gallery_thumb/PreFlight_Airport_Parking_Garage_ORD2.png?1781720446",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040403/search_thumb/PreFlight_Airport_Parking_Garage_ORD2.png?1781720446",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040403/res_ticket/PreFlight_Airport_Parking_Garage_ORD2.png?1781720446",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040403/hub_frontpage/PreFlight_Airport_Parking_Garage_ORD2.png?1781720446",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 2,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040409/original/PreFlight_Airport_Parking_Garage_ORD3.png?1781720449",
+                  "width": 1000,
+                  "height": 750
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040409/logo/PreFlight_Airport_Parking_Garage_ORD3.png?1781720449",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040409/gallery/PreFlight_Airport_Parking_Garage_ORD3.png?1781720449",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040409/gallery_thumb/PreFlight_Airport_Parking_Garage_ORD3.png?1781720449",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040409/search_thumb/PreFlight_Airport_Parking_Garage_ORD3.png?1781720449",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040409/res_ticket/PreFlight_Airport_Parking_Garage_ORD3.png?1781720449",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040409/hub_frontpage/PreFlight_Airport_Parking_Garage_ORD3.png?1781720449",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 3,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040415/original/PreFlight_Airport_Parking_Garage_ORD4.jpg?1781720451",
+                  "width": 1000,
+                  "height": 750
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040415/logo/PreFlight_Airport_Parking_Garage_ORD4.jpg?1781720451",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040415/gallery/PreFlight_Airport_Parking_Garage_ORD4.jpg?1781720452",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040415/gallery_thumb/PreFlight_Airport_Parking_Garage_ORD4.jpg?1781720451",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040415/search_thumb/PreFlight_Airport_Parking_Garage_ORD4.jpg?1781720451",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040415/res_ticket/PreFlight_Airport_Parking_Garage_ORD4.jpg?1781720451",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040415/hub_frontpage/PreFlight_Airport_Parking_Garage_ORD4.jpg?1781720452",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 4,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040421/original/PreFlight_Airport_Parking_Garage_ORD5.png?1781720454",
+                  "width": 1000,
+                  "height": 750
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040421/logo/PreFlight_Airport_Parking_Garage_ORD5.png?1781720454",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040421/gallery/PreFlight_Airport_Parking_Garage_ORD5.png?1781720455",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040421/gallery_thumb/PreFlight_Airport_Parking_Garage_ORD5.png?1781720454",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040421/search_thumb/PreFlight_Airport_Parking_Garage_ORD5.png?1781720454",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040421/res_ticket/PreFlight_Airport_Parking_Garage_ORD5.png?1781720455",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040421/hub_frontpage/PreFlight_Airport_Parking_Garage_ORD5.png?1781720455",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 5,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040391/original/PreFlight_Airport_Parking_Garage_ORD7.jpg?1781720440",
+                  "width": 1000,
+                  "height": 750
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040391/logo/PreFlight_Airport_Parking_Garage_ORD7.jpg?1781720440",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040391/gallery/PreFlight_Airport_Parking_Garage_ORD7.jpg?1781720441",
+                  "width": 800,
+                  "height": 600
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040391/gallery_thumb/PreFlight_Airport_Parking_Garage_ORD7.jpg?1781720440",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040391/search_thumb/PreFlight_Airport_Parking_Garage_ORD7.jpg?1781720440",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040391/res_ticket/PreFlight_Airport_Parking_Garage_ORD7.jpg?1781720440",
+                  "width": 300,
+                  "height": 225
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040391/hub_frontpage/PreFlight_Airport_Parking_Garage_ORD7.jpg?1781720441",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            },
+            {
+              "position": 6,
+              "sizes": {
+                "original": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040427/original/PreFlight_Airport_Parking_Garage_ORD6.png?1781720457",
+                  "width": 800,
+                  "height": 602
+                },
+                "logo": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040427/logo/PreFlight_Airport_Parking_Garage_ORD6.png?1781720457",
+                  "width": 133,
+                  "height": 100
+                },
+                "gallery": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040427/gallery/PreFlight_Airport_Parking_Garage_ORD6.png?1781720458",
+                  "width": 800,
+                  "height": 602
+                },
+                "gallery_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040427/gallery_thumb/PreFlight_Airport_Parking_Garage_ORD6.png?1781720457",
+                  "width": 100,
+                  "height": 75
+                },
+                "search_thumb": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040427/search_thumb/PreFlight_Airport_Parking_Garage_ORD6.png?1781720457",
+                  "width": 130,
+                  "height": 130
+                },
+                "res_ticket": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040427/res_ticket/PreFlight_Airport_Parking_Garage_ORD6.png?1781720458",
+                  "width": 300,
+                  "height": 226
+                },
+                "hub_frontpage": {
+                  "URL": "https://d2uqqhmijd5j2z.cloudfront.net/files/1040427/hub_frontpage/PreFlight_Airport_Parking_Garage_ORD6.png?1781720458",
+                  "width": 300,
+                  "height": 300
+                }
+              }
+            }
+          ],
+          "_links": {
+            "self": {
+              "href": "/locations/65345"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=location_id:65345&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "pw:reviews": {
+              "href": "/locations/65345/reviews"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        },
+        "pw:venue": {
+          "id": 5,
+          "name": "O'Hare Airport",
+          "address1": "10000 Bessie Coleman Dr",
+          "city": "Chicago",
+          "state": "IL",
+          "postal_code": "60666",
+          "coordinates": [
+            41.98056,
+            -87.885705
+          ],
+          "timezone": "America/Chicago",
+          "description": "<p>Need parking at the  largest passenger airport in the state of Illinois? Well you\u2019re in luck, ParkWhiz has got your back. </p>\r\n\r\n<p>The third busiest airport in the world, Chicago O\u2019Hare Airport (ORD) had more than 64 million passengers fly through in 2009.  Over 2,000 flights per day going to and from more than 100 U.S. and international destinations also make O\u2019Hare the world\u2019s second busiest airport in terms of aircraft movement. Before 2007, it was voted \u201cBest Airport in North America\u201d for a decade by two top travel magazines.</p>\r\n\r\n<p>Several O\u2019Hare airport parking options are available to passengers via the City of Chicago Department of Aviation (CDA) which run the airport. A variety of parking including, hourly, daily, economy, and valet parking options are available. You can also park off-site at a private off-airport parking facility that\u2019s only a short distance from the airport. In addition, many ORD airport hotels have their own parking or \u2018park, sleep, and fly\u2019 services available to ORD passengers.</p>\r\n\r\n<p>With so many options, finding the perfect O\u2019Hare parking option can be tough. Don\u2019t fret! Here are a few  tricks and tips to help you find the best option for you on this page:</p>\r\n\r\n<p>Compare and check ORD parking rates. ParkWhiz makes this easy, just put in your arrival and departure dates and times into the timepicker at the top of the page. Once you\u2019ve set your timeframe, the map will automatically show you all of the parking options available, with details and pictures to the left. Get the best available rate by comparing all locations at once.</p>\r\n\r\n<p>Choose your ORD parking facility. With everything on one page, it\u2019s easy to pick the best deal at the most convenient parking garage or lot. Click the location details to see the ins and outs of shuttle drop-off, pick up, and the facility\u2019s amenities. </p>\r\n\r\n<p>Reserve your parking space. Once you\u2019ve made a choice, click the \u201cbook now\u201d button to reserved your parking. Wasn\u2019t that easy? You\u2019re all set and ready to go with an ORD airport parking space.</p>\r\n\r\n<p>Parking at other airports:</p>\r\n<a href=\"https://www.parkwhiz.com/chicago-midway-airport-parking\">Midway Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/cleveland-airport-parking/\">Cleveland Airport Parking</a>\r\n\r\n\r\n<a href=\"https://www.parkwhiz.com/detroit-metropolitan-wayne-county-airport-parking\"> Detroit Airport Parking</a>\r\n\r\n<p><a href=\"http://www.parkwhiz.com/p/chicago-parking/\">Chicago Parking</a> near other popular destinations:</p>\r\n\r\n<ul>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Soldier Field\" href=\"http://www.parkwhiz.com/soldier-field-parking/\">Soldier Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | United Center\" href=\"http://www.parkwhiz.com/united-center-parking/\">United Center</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Guaranteed Rate Field\" href=\"http://www.parkwhiz.com/us-cellular-field-parking/\">Guaranteed Rate Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Wrigley Field\" href=\"http://www.parkwhiz.com/wrigley-field-parking/\">Wrigley Field</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Merchandise Mart\" href=\"http://www.parkwhiz.com/merchandise-mart-parking/\">Merchandise Mart</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | McCormick Place\" href=\"http://www.parkwhiz.com/mccormick-place-parking/\">McCormick Place</a></li>\r\n\t<li><a class=\"gaq-trackEvent\" data-label=\"Chicago | Chicago Midway Airport\" href=\"http://www.parkwhiz.com/chicago-midway-airport-parking/\">Chicago Midway Airport</a></li>\r\n</ul>",
+          "venue_type": "Airport",
+          "website": "http://www.ohare-airport.org",
+          "enhanced_airport": true,
+          "outline": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                -87.88691,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.98146
+              ],
+              [
+                -87.8845,
+                41.97966
+              ],
+              [
+                -87.88691,
+                41.97966
+              ]
+            ]
+          },
+          "_links": {
+            "self": {
+              "href": "/venues/5"
+            },
+            "pw:quotes": {
+              "href": "/quotes?q=venue_id:5&start_time=2026-09-10T10:00:00-05:00&end_time=2026-09-13T18:00:00-05:00"
+            },
+            "site:purchase": null,
+            "curies": [
+              {
+                "name": "pw",
+                "href": "https://api.parkwhiz.com/v4/{rel}",
+                "templated": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

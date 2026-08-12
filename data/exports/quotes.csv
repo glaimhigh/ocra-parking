@@ -1,0 +1,175 @@
+id,facility_id,airport,window_start,window_end,currency,total_price_cents,price_basis,parking_type,available_spaces,fetched_at,provider,provider_facility_id,facility_name
+254,80,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5058,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,1,105 Airport Parking
+271,97,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4928,window_total,Indoor Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,5,405 Airport Parking
+280,106,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4445,window_total,Covered Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,439,909 Pacific Coast Hwy Garage
+283,109,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6293,window_total,Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,141,9750 Airport Blvd
+285,111,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7195,window_total,Covered Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,140,9750 Airport Blvd
+277,103,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7375,window_total,Indoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,301,AC Hotel by Marriott
+301,127,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,319,AC Hotel by Marriott
+256,82,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,8281,window_total,Self-Park Garage,,2026-08-11T22:46:12+00:00,cheap_airport_parking,26,Airport Center Parking
+261,87,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7349,window_total,Rooftop Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,27,Airport Center Parking
+264,90,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6046,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,65,Airport Spectrum Parking
+288,114,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5195,window_total,Outdoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,447,Cambria LAX
+269,95,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7051,window_total,Covered Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,509,Embassy Suites LAX North
+278,104,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6722,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,402,Embassy Suites LAX South
+287,113,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6063,window_total,Indoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,317,FOX Auto Parks
+294,120,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5628,window_total,Outdoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,311,FOX Auto Parks
+295,121,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5839,window_total,Outdoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,3,FOX Auto Parks
+267,93,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6716,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,465,Hilton Garden Inn
+257,83,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7813,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,16,Hilton LAX Parking
+262,88,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,10013,window_total,Indoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,17,Hilton LAX Parking
+304,130,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Outdoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,355,Hyatt Place LAX El Segundo
+300,126,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Outdoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,13,Hyatt Regency LAX Parking
+258,84,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7349,window_total,Rooftop Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,109,Joe's Airport Parking
+272,98,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9689,window_total,Self-Park Garage,,2026-08-11T22:46:12+00:00,cheap_airport_parking,174,Joe's Airport Parking
+290,116,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4995,window_total,Outdoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,39,June Hotel Parking
+265,91,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4331,window_total,Covered Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,434,Kilroy Airport Center LAX
+266,92,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,10275,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,494,Marina del Rey Marriott
+255,81,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7195,window_total,Indoor Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,21,Marriott LAX Parking
+297,123,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,15665,window_total,Indoor Valet Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,22,Marriott LAX Parking
+299,125,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Outdoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,406,Official LAX Budget Lot
+284,110,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6656,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,340,PrimePark LAX
+253,79,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,8208,window_total,Indoor Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,4,QuikPark LAX
+270,96,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7195,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,67,Renaissance LAX Parking
+289,115,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7635,window_total,Outdoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,341,Renaissance LAX Parking
+296,122,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,15995,window_total,Indoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,57,Renaissance LAX Parking
+305,131,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Outdoor Valet Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,84,Sams Park
+276,102,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,11595,window_total,Outdoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,68,Sheraton Gateway
+275,101,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9395,window_total,Outdoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,316,Sonesta LAX
+303,129,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,357,South Bay Airport Parking
+306,132,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Indoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,358,South Bay Airport Parking
+268,94,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4288,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,475,South Garage LAX
+302,128,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,,window_total,Outdoor Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,15,Sunrise LAX Parking
+291,117,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,12017,window_total,Indoor Valet,,2026-08-11T22:46:12+00:00,cheap_airport_parking,455,The Parking Spot Century
+292,118,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,10477,window_total,Rooftop Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,456,The Parking Spot Century
+293,119,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,11577,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,454,The Parking Spot Century
+281,107,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,11577,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,452,The Parking Spot Sepulveda
+282,108,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,10477,window_total,Rooftop Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,453,The Parking Spot Sepulveda
+259,85,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,8308,window_total,Indoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,336,Top Spots in QuikPark
+286,112,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4456,window_total,Outdoor Self,,2026-08-11T22:46:12+00:00,cheap_airport_parking,339,UVP LAX Airport Parking
+273,99,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4730,window_total,Indoor Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,10,Vpne Parking Garage
+274,100,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,8281,window_total,Rooftop Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,124,WallyPark Premier Garage
+279,105,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,13447,window_total,Self-Park Garage,,2026-08-11T22:46:12+00:00,cheap_airport_parking,121,WallyPark Premier Garage
+298,124,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,19550,window_total,Indoor Valet Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,122,WallyPark Premier Garage
+260,86,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9395,window_total,Covered Valet Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,25,Westin Los Angeles Airport
+263,89,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6755,window_total,Self Parking,,2026-08-11T22:46:12+00:00,cheap_airport_parking,11,Westin Los Angeles Airport
+240,66,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5200,window_total,"Attended, Covered, Valet, Restrooms (available)",,2026-08-11T19:52:44+00:00,parkwhiz,57000,105 Airport Parking
+239,65,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6898,window_total,"Attended, Unobstructed, Covered, Security (available)",,2026-08-11T19:52:44+00:00,parkwhiz,10756,Airport Center Parking LAX
+244,70,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5306,window_total,"Attended, Covered, Unobstructed, Accessible (available)",,2026-08-11T19:52:44+00:00,parkwhiz,57933,Airport Spectrum Garage LAX
+234,60,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5599,window_total,"Covered, Restrooms, Unobstructed, Accessible (available)",,2026-08-11T19:52:44+00:00,parkwhiz,12043,Embassy Suites LAX
+251,77,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6535,window_total,"Attended, Restrooms, Unobstructed, Electric Car Charging (available)",,2026-08-11T19:52:44+00:00,parkwhiz,56166,Fox Parking Lot - Los Angeles LAX - Valet
+250,76,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6398,window_total,"Attended, Covered, Security, Restrooms (available)",,2026-08-11T19:52:44+00:00,parkwhiz,63866,Hilton Garden Inn LAX Los Angeles Airport Garage
+235,61,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6898,window_total,"Attended, Unobstructed, Electric Car Charging, Covered (available)",,2026-08-11T19:52:44+00:00,parkwhiz,10755,Joe's Airport Parking LAX
+242,68,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5136,window_total,"Attended, Security, Unobstructed, Accessible (available)",,2026-08-11T19:52:44+00:00,parkwhiz,56100,LAX Operating- 9750 Airport Blvd (Formerly Four Points by Sheraton)
+241,67,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6000,window_total,"Unobstructed, Attended, Covered, Security (available)",,2026-08-11T19:52:44+00:00,parkwhiz,10480,Marriott Hotel LAX
+233,59,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,11084,window_total,"Covered, Unobstructed, Attended, Security (available)",,2026-08-11T19:52:44+00:00,parkwhiz,59931,QuikPark LAX  Garage
+243,69,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5131,window_total,"Attended, Covered, Security, Valet (available)",,2026-08-11T19:52:44+00:00,parkwhiz,8810,Renaissance LAX - Valet Kiosk
+237,63,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,14380,window_total,"Attended, Security, Valet, Restrooms (available)",,2026-08-11T19:52:44+00:00,parkwhiz,9299,Sam’s Parking LAX - Valet
+236,62,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,16960,window_total,"Attended, Valet, Covered, Security (available)",,2026-08-11T19:52:44+00:00,parkwhiz,60204,Sheraton Gateway Parking LAX - Valet
+252,78,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4708,window_total,"Attended, Covered, Unobstructed, Accessible (available)",,2026-08-11T19:52:44+00:00,parkwhiz,55475,Simply Park LAX Airport Garage
+238,64,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6600,window_total,"Attended, Security, Valet, Restrooms (available)",,2026-08-11T19:52:44+00:00,parkwhiz,2409,Sonesta LAX
+246,72,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3424,window_total,"Unobstructed, Attended, Covered, Security (limited)",,2026-08-11T19:52:44+00:00,parkwhiz,63919,Sonesta Select LAX – Lot (2000 E. Mariposa Ave.)
+245,71,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4922,window_total,"Covered, Unobstructed, Accessible, Electric Car Charging (available)",,2026-08-11T19:52:44+00:00,parkwhiz,64095,South Garage LAX
+248,74,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,15580,window_total,"Attended, Valet, Restrooms, Accessible (available)",,2026-08-11T19:52:44+00:00,parkwhiz,10119,VRC Airport Parking - 10100 Aviation Blvd. Lot
+247,73,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7858,window_total,"Attended, Unobstructed, Electric Car Charging, Covered (available)",,2026-08-11T19:52:44+00:00,parkwhiz,10300,WallyPark LAX Premier Garage
+249,75,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6784,window_total,"Attended, Security, Unobstructed, Covered (available)",,2026-08-11T19:52:44+00:00,parkwhiz,10487,Westin Hotel LAX
+212,38,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4357,window_total,Scan In/Out,49,2026-08-11T19:52:33+00:00,spothero,95586,105 Airport Parking - Covered Self Park
+232,58,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3000,window_total,Self Park / See Attendant,10,2026-08-11T19:52:33+00:00,spothero,88636,1950 Sawtelle Blvd. (11269 La Grange Ave) LAX - Covered Self Park
+218,44,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3730,window_total,Scan In/Out,130,2026-08-11T19:52:33+00:00,spothero,120273,405 Airport Parking - Covered Self Park
+201,27,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9348,window_total,Monitored by License Plate,40,2026-08-11T19:52:33+00:00,spothero,131127,5430 W Century Blvd. - Uncovered Self Park
+211,37,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,2996,window_total,Pull Ticket / See Attendant,167,2026-08-11T19:52:33+00:00,spothero,113110,909 PCH Garage - Covered Self Park
+184,10,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6160,window_total,Scan In/Out,20,2026-08-11T19:52:33+00:00,spothero,117003,9750 Airport Blvd - Covered Self Park
+185,11,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9137,window_total,Scan In/Out,25,2026-08-11T19:52:33+00:00,spothero,123678,9750 Airport Blvd. - Uncovered Self Park
+207,33,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6700,window_total,Valet,61,2026-08-11T19:52:33+00:00,spothero,13257,AC Marriott - Covered Valet
+177,3,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6740,window_total,Scan In/Out,7,2026-08-11T19:52:33+00:00,spothero,89053,Airport Center LAX - Uncovered Rooftop Self Park
+182,8,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7635,window_total,Scan In/Out,994,2026-08-11T19:52:33+00:00,spothero,4396,Airport Center Parking - Covered Self Park
+175,1,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5196,window_total,Self Park / See Attendant,388,2026-08-11T19:52:33+00:00,spothero,4712,Airport Spectrum LAX - Covered Self Park
+223,49,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,16899,window_total,Valet,150,2026-08-11T19:52:33+00:00,spothero,4235,Airport Valet Curbside - Uncovered Curbside Valet
+226,52,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5400,window_total,Self Park / See Attendant,19,2026-08-11T19:52:33+00:00,spothero,103770,Cambria LAX - Uncovered Self Park
+204,30,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3600,window_total,Self Park / See Attendant,68,2026-08-11T19:52:33+00:00,spothero,132416,City Center Parking - Covered Self Park
+231,57,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3600,window_total,Monitored by License Plate,3,2026-08-11T19:52:33+00:00,spothero,124965,Comet Motel LAX - Uncovered Self Park
+190,16,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,8883,window_total,Self Park / See Attendant,29,2026-08-11T19:52:33+00:00,spothero,112582,Courtyard Marriott LAX - Uncovered Self Park
+181,7,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6856,window_total,Pull Ticket / See Attendant,39,2026-08-11T19:52:33+00:00,spothero,112614,Embassy Suites LAX North - Covered Self Park
+215,41,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4588,window_total,Operator Scan Print/Mobile,150,2026-08-11T19:52:33+00:00,spothero,108975,Embassy Suites South LAX - Covered Self Park
+225,51,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,8460,window_total,Operator Scan Print/Mobile,30,2026-08-11T19:52:33+00:00,spothero,97008,Fairfield by Marriott Inn & Suites LAX - Uncovered Self Park
+209,35,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5611,window_total,Valet,14,2026-08-11T19:52:33+00:00,spothero,16398,Fox Parking LAX - Indoor Valet
+206,32,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5175,window_total,Scan In for Ticket / LPR Out,75,2026-08-11T19:52:33+00:00,spothero,16397,Fox Parking LAX - Uncovered Self Park
+205,31,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5386,window_total,Scan In/Out,75,2026-08-11T19:52:33+00:00,spothero,15931,Fox Parking LAX - Uncovered Valet
+210,36,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5600,window_total,LPR Only Opens Gates,68,2026-08-11T19:52:33+00:00,spothero,140376,Hilton Garden Inn LAX Los Angeles Airport - Covered Self Park
+213,39,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5900,window_total,Self Park / See Attendant,19,2026-08-11T19:52:33+00:00,spothero,84565,Hyatt Place LAX El Segundo - Uncovered Self Park
+188,14,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,8229,window_total,Scan In/Out,994,2026-08-11T19:52:33+00:00,spothero,4105,Joe's Airport Parking - Covered Self Park Garage
+183,9,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6182,window_total,Scan In/Out,95,2026-08-11T19:52:33+00:00,spothero,89120,Joe's Airport Parking - LAX - Uncovered Rooftop Self Park
+197,23,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3796,window_total,Pull Ticket / Call Button,249,2026-08-11T19:52:33+00:00,spothero,114693,Kilroy Airport Center - Covered Self Park
+178,4,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6070,window_total,Scan In/Out,737,2026-08-11T19:52:33+00:00,spothero,14934,LAX Marriott Hotel - Covered Self Park
+179,5,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,13039,window_total,Valet,50,2026-08-11T19:52:33+00:00,spothero,15185,LAX Marriott Hotel - Uncovered Valet
+224,50,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,16899,window_total,Valet,100,2026-08-11T19:52:33+00:00,spothero,7210,LAX Parking Curb Express - Covered Curbside Valet
+222,48,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,16899,window_total,Valet,100,2026-08-11T19:52:33+00:00,spothero,4236,LAX Parking Curb Express - Uncovered Curbside Valet
+208,34,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,2800,window_total,Scan In/Out,96,2026-08-11T19:52:33+00:00,spothero,89187,Lot 18 - Uncovered Self Park
+229,55,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,2400,window_total,Self Park / See Attendant,43,2026-08-11T19:52:33+00:00,spothero,134788,Manhattan Beach Towers - Covered Self Park
+230,56,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,2920,window_total,Valet,60,2026-08-11T19:52:33+00:00,spothero,4348,Marina del Rey Marriott - Covered Valet
+228,54,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6461,window_total,Operator Scan Print/Mobile,100,2026-08-11T19:52:33+00:00,spothero,31238,PrimePark LAX - Premier Self Park
+193,19,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7833,window_total,Pull Ticket / See Attendant,399,2026-08-11T19:52:33+00:00,spothero,107005,QuikPark LAX - Covered Self Park
+192,18,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,6400,window_total,Self Park / See Attendant,166,2026-08-11T19:52:33+00:00,spothero,3310,Renaissance Hotel LAX - Covered Self Park
+191,17,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,14805,window_total,Pull Ticket / Call Button,60,2026-08-11T19:52:33+00:00,spothero,3222,Renaissance Hotel LAX - Covered Valet
+200,26,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,16476,window_total,Valet,100,2026-08-11T19:52:33+00:00,spothero,3332,Sam's Park LAX - Covered Curbside Valet
+194,20,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,16476,window_total,Valet,100,2026-08-11T19:52:33+00:00,spothero,3333,Sam's Park LAX - Uncovered Curbside Valet
+180,6,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,14805,window_total,Valet,20,2026-08-11T19:52:33+00:00,spothero,109011,Sheraton Gateway Hotel LAX - Uncovered Valet
+216,42,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4095,window_total,Scan In/Out,75,2026-08-11T19:52:33+00:00,spothero,89221,Simply Park LAX - Covered Self Park
+176,2,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7403,window_total,Valet,32,2026-08-11T19:52:33+00:00,spothero,7105,Sonesta LAX - Uncovered Valet
+220,46,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3600,window_total,Self Park / See Attendant,17,2026-08-11T19:52:33+00:00,spothero,140869,Sonesta Select Los Angeles LAX El Segundo - Uncovered Self Park
+196,22,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3987,window_total,Scan In/Out,43,2026-08-11T19:52:33+00:00,spothero,112581,South Garage LAX - Covered Self Park
+189,15,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,10694,window_total,Scan In/Out,994,2026-08-11T19:52:33+00:00,spothero,12984,The Parking Spot Century - Covered Self Park
+187,13,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,11066,window_total,Scan In/Out,1178,2026-08-11T19:52:33+00:00,spothero,12985,The Parking Spot Century - Covered Valet
+186,12,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9764,window_total,Scan In/Out,422,2026-08-11T19:52:33+00:00,spothero,12983,The Parking Spot Century - Uncovered Rooftop Self Park
+221,47,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,10694,window_total,Scan In/Out,706,2026-08-11T19:52:33+00:00,spothero,13025,The Parking Spot Sepulveda - Covered Self Park
+219,45,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9764,window_total,Scan In/Out,311,2026-08-11T19:52:33+00:00,spothero,13026,The Parking Spot Sepulveda - Uncovered Rooftop Self Park
+203,29,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,5440,window_total,Scan In/Out,479,2026-08-11T19:52:33+00:00,spothero,104599,The Westin LAX - Covered Self Park
+214,40,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4400,window_total,Self Park / See Attendant,10,2026-08-11T19:52:33+00:00,spothero,89952,Travelodge LAX South - Uncovered Self Park
+227,53,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,3796,window_total,Self Park / See Attendant,92,2026-08-11T19:52:33+00:00,spothero,92286,UVP LAX - Uncovered Self Park
+217,43,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,4119,window_total,Scan In/Out,48,2026-08-11T19:52:33+00:00,spothero,89353,VPNE Park LAX - Premium Ground Level Self Park
+199,25,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,12753,window_total,Scan In/Out,1000,2026-08-11T19:52:33+00:00,spothero,7138,WallyPark LAX Premier - Covered Self Park
+198,24,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,18802,window_total,Operator Scan Print/Mobile,1000,2026-08-11T19:52:33+00:00,spothero,7099,WallyPark LAX Premier - Covered Valet
+195,21,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,7635,window_total,Operator Scan Print/Mobile,998,2026-08-11T19:52:33+00:00,spothero,3330,WallyPark LAX Premier - Uncovered Rooftop Self Park
+202,28,LAX,2026-09-10T10:00:00-07:00,2026-09-13T18:00:00-07:00,USD,9518,window_total,Valet,67,2026-08-11T19:52:33+00:00,spothero,3219,Westin LAX - Covered Valet
+341,167,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,10642,window_total,Indoor Valet,,2026-08-11T22:46:15+00:00,cheap_airport_parking,190,Blue Sky Parking
+347,173,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,9250,window_total,Outdoor Valet,,2026-08-11T22:46:15+00:00,cheap_airport_parking,191,Blue Sky Parking
+342,168,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,7295,window_total,Self Parking,,2026-08-11T22:46:15+00:00,cheap_airport_parking,195,Crowne Plaza O'Hare Parking
+339,165,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,22295,window_total,Outdoor Self Parking,,2026-08-11T22:46:15+00:00,cheap_airport_parking,273,Hyatt Place O'hare
+343,169,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,8530,window_total,Uncovered Self,,2026-08-11T22:46:15+00:00,cheap_airport_parking,464,Hyatt Regency ORD
+340,166,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,8595,window_total,Indoor Self Parking,,2026-08-11T22:46:15+00:00,cheap_airport_parking,288,Loews Chicago O'Hare
+348,174,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,,window_total,Outdoor Valet,,2026-08-11T22:46:15+00:00,cheap_airport_parking,183,Park N' Jet
+344,170,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,11886,window_total,Uncovered Self,,2026-08-11T22:46:15+00:00,cheap_airport_parking,531,PreFlight ORD Airport
+345,171,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,13374,window_total,Covered Self,,2026-08-11T22:46:15+00:00,cheap_airport_parking,532,PreFlight ORD Airport
+346,172,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,14862,window_total,Premium Self Covered,,2026-08-11T22:46:15+00:00,cheap_airport_parking,533,PreFlight ORD Airport
+336,162,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,8461,window_total,"Attended, Restrooms, Unobstructed, Covered (available)",,2026-08-11T19:52:46+00:00,parkwhiz,59363,Hyatt Regency O’Hare Airport Lot
+335,161,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,8400,window_total,"Attended, Covered, Security, Restrooms (available)",,2026-08-11T19:52:46+00:00,parkwhiz,15012,Loews Chicago O'Hare Hotel Garage
+337,163,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,15620,window_total,"Unobstructed, Attended, Covered, Security (available)",,2026-08-11T19:52:46+00:00,parkwhiz,2162,Marriott Suites  O'Hare ORD
+338,164,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,9240,window_total,"Attended, Security, Restrooms, Unobstructed (available)",,2026-08-11T19:52:46+00:00,parkwhiz,65345,PreFlight Airport Parking Garage ORD
+333,159,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,3400,window_total,Monitored by License Plate,77,2026-08-11T19:52:38+00:00,spothero,32523,Baymont by Wyndham ORD - Uncovered Self Park
+327,153,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,7000,window_total,Scan In/Out,55,2026-08-11T19:52:38+00:00,spothero,686,Chicago Marriott O'Hare - Uncovered Self Park
+318,144,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,7614,window_total,LPR Only Opens Gates,44,2026-08-11T19:52:38+00:00,spothero,1578,Chicago Marriott Suites O'Hare - Uncovered Self Park
+325,151,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,6400,window_total,Monitored by License Plate,24,2026-08-11T19:52:38+00:00,spothero,130501,Courtyard by Marriott Chicago O'Hare - Uncovered Self Park
+331,157,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,5200,window_total,Monitored by License Plate,20,2026-08-11T19:52:38+00:00,spothero,152325,Courtyard by Marriott Wood Dale / Itasca - Uncovered Self Park
+308,134,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,5684,window_total,Self Park / See Attendant,34,2026-08-11T19:52:38+00:00,spothero,3609,Crowne Plaza O'Hare - Uncovered Self Park
+328,154,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,4614,window_total,Pull Ticket / Scan Out,995,2026-08-11T19:52:38+00:00,spothero,586,Cumberland Blue Line - Covered Self Park
+332,158,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,2920,window_total,Monitored by License Plate,17,2026-08-11T19:52:38+00:00,spothero,107533,Des Plaines Motel - Uncovered Self Park
+334,160,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,3600,window_total,Monitored by License Plate,49,2026-08-11T19:52:38+00:00,spothero,100876,DoubleTree by Hilton O'Hare (Schaumburg) - Uncovered Self Parking
+309,135,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,20727,window_total,Valet,14,2026-08-11T19:52:38+00:00,spothero,131203,Hilton Chicago O'Hare Airport - Uncovered Valet
+324,150,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,7000,window_total,Self Park / See Attendant,92,2026-08-11T19:52:38+00:00,spothero,87538,Hyatt Centric Chicago O’Hare - Covered Self Park
+311,137,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,8467,window_total,Scan In/Out,332,2026-08-11T19:52:38+00:00,spothero,106017,Hyatt Regency O'Hare Chicago - Covered or Uncovered Self Park
+310,136,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,9729,window_total,Pull Ticket / Call Button,45,2026-08-11T19:52:38+00:00,spothero,14742,Loews Chicago O'Hare - Covered Self Park
+320,146,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,10575,window_total,Self Park / See Attendant,398,2026-08-11T19:52:38+00:00,spothero,3193,O'Hare Blue Sky Parking - Indoor Valet
+322,148,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,9306,window_total,Self Park / See Attendant,398,2026-08-11T19:52:38+00:00,spothero,3194,O'Hare Blue Sky Parking - Uncovered Valet-Assist
+329,155,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,6400,window_total,Scan In/Out,297,2026-08-11T19:52:38+00:00,spothero,8589,Park & Ride Lot - Uncovered Self Park
+323,149,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,16661,window_total,Pull Ticket / See Attendant,30,2026-08-11T19:52:38+00:00,spothero,3016,PreFlight O'Hare - Covered Self Park
+321,147,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,18234,window_total,Pull Ticket / See Attendant,25,2026-08-11T19:52:38+00:00,spothero,2972,PreFlight O'Hare - Premium Covered Self Park
+319,145,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,14266,window_total,Pull Ticket / See Attendant,25,2026-08-11T19:52:38+00:00,spothero,3017,PreFlight O'Hare - Rooftop Self Park
+312,138,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,4565,window_total,Pull Ticket / Scan Out,89,2026-08-11T19:52:38+00:00,spothero,11056,Rosemont Blue Line - Uncovered Self Park
+326,152,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,6564,window_total,Scan In/Out,993,2026-08-11T19:52:38+00:00,spothero,5073,Routes Airport Parking - Uncovered Valet
+316,142,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,19247,window_total,Self Park / See Attendant,30,2026-08-11T19:52:38+00:00,spothero,13841,Sheraton Suites O'Hare - Covered Self Park
+314,140,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,12902,window_total,Monitored by License Plate,10,2026-08-11T19:52:38+00:00,spothero,53445,Sheraton Suites O'Hare - Covered Self Park (No Shuttle)
+315,141,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,17132,window_total,Monitored by License Plate,15,2026-08-11T19:52:38+00:00,spothero,13284,Sheraton Suites O'Hare - Uncovered Self Park
+313,139,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,11633,window_total,Monitored by License Plate,9,2026-08-11T19:52:38+00:00,spothero,53412,Sheraton Suites O'Hare - Uncovered Self Park (No Shuttle)
+330,156,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,6400,window_total,Self Park / See Attendant,25,2026-08-11T19:52:38+00:00,spothero,88030,Super 8 by Wyndham O'Hare Airport - Uncovered Self Park
+307,133,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,9835,window_total,Scan In/Out,44,2026-08-11T19:52:38+00:00,spothero,12897,The Rose Hotel - Uncovered Self Park
+317,143,ORD,2026-09-10T10:00:00-05:00,2026-09-13T18:00:00-05:00,USD,7948,window_total,LPR or Scan In/Out,143,2026-08-11T19:52:38+00:00,spothero,58923,Westin O'Hare - Uncovered Self Park

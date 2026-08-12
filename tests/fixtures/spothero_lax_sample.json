@@ -1,0 +1,1229 @@
+{
+  "provider": "spothero",
+  "airport": "LAX",
+  "window_start": "2026-09-10T10:00:00-07:00",
+  "window_end": "2026-09-13T18:00:00-07:00",
+  "url": "https://api.spothero.com/v2/search/airport?iata=LAX&starts=2026-09-10T10:00:00&ends=2026-09-13T18:00:00",
+  "fetched_at": "2026-08-11T19:52:33+00:00",
+  "payload": {
+    "airport": {
+      "code": "LAX",
+      "full_name": "Los Angeles International Airport",
+      "short_name": "LAX",
+      "latitude": 33.9398799446,
+      "longitude": -118.38621402100001
+    },
+    "results": [
+      {
+        "distance": {
+          "linear_meters": 663.2090971555446
+        },
+        "vehicle": null,
+        "rates": [
+          {
+            "airport": {
+              "tag": null,
+              "comparisons": null,
+              "redemption_type": "self",
+              "parking_pass": {
+                "type": "self_park_see_attendant",
+                "display_name": "Self Park / See Attendant"
+              },
+              "amenities": [
+                {
+                  "type": "self_park",
+                  "display_name": "Self Park",
+                  "description": "Users may park their own vehicles at this facility."
+                },
+                {
+                  "type": "covered",
+                  "display_name": "Garage - Covered",
+                  "description": "The facility has a roof over the vehicles."
+                },
+                {
+                  "type": "attendant",
+                  "display_name": "On-Site Staff",
+                  "description": "The facility has staff on-site for assistance and questions."
+                },
+                {
+                  "type": "shuttle",
+                  "display_name": "Airport Shuttle",
+                  "description": "The facility has a shuttle available to nearby destinations, like an airport."
+                }
+              ],
+              "lowest_daily_rate": {
+                "currency_code": "USD",
+                "value": 0
+              }
+            },
+            "quote": {
+              "meta": {
+                "quote_mac": "1100157138",
+                "quote_valid_until": "2026-09-13T18:00:00-07:00",
+                "partner_id": "",
+                "quote_token": ""
+              },
+              "total_price": {
+                "currency_code": "USD",
+                "value": 5196
+              },
+              "order": [
+                {
+                  "meta": {},
+                  "starts": "2026-09-10T10:00:00-07:00",
+                  "ends": "2026-09-13T18:00:00-07:00",
+                  "total_price": {
+                    "currency_code": "USD",
+                    "value": 5196
+                  },
+                  "facility_id": "4712",
+                  "rate_id": "1100157138",
+                  "items": [
+                    {
+                      "type": "rental",
+                      "short_description": "$10.74 x 4 days",
+                      "full_description": "",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 4296
+                      }
+                    },
+                    {
+                      "type": "optimization_fee",
+                      "short_description": "Additional Fees",
+                      "full_description": "This amount covers fees charged by the facility operator for costs such as airport charges, facility fees, and additional operator expenses, as estimated by SpotHero.",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 500
+                      }
+                    },
+                    {
+                      "type": "blanket_fee",
+                      "short_description": "Service Fee",
+                      "full_description": "The service fee helps us cover the costs of running our platform and providing services related to your reservation. For more information, visit our FAQs.",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 400
+                      }
+                    }
+                  ]
+                }
+              ],
+              "items": [
+                {
+                  "type": "rental",
+                  "short_description": "$10.74 x 4 days",
+                  "full_description": "",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 4296
+                  }
+                },
+                {
+                  "type": "optimization_fee",
+                  "short_description": "Additional Fees",
+                  "full_description": "This amount covers fees charged by the facility operator for costs such as airport charges, facility fees, and additional operator expenses, as estimated by SpotHero.",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 500
+                  }
+                },
+                {
+                  "type": "blanket_fee",
+                  "short_description": "Service Fee",
+                  "full_description": "The service fee helps us cover the costs of running our platform and providing services related to your reservation. For more information, visit our FAQs.",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 400
+                  }
+                }
+              ],
+              "advertised_price": {
+                "currency_code": "USD",
+                "value": 1074
+              }
+            }
+          }
+        ],
+        "availability": {
+          "unavailable_reasons": [],
+          "available_spaces": 388,
+          "available": true
+        },
+        "facility": {
+          "airport": {
+            "logo": {
+              "id": "139596",
+              "url": "https://res.cloudinary.com/spothero/image/upload/w_212,h_131,q_50,x_106,y_65,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1675892555/yxhq5iphzordbvp3fstm.png",
+              "alt_text": "5757 West Century Boulevard Parking"
+            },
+            "redemption_instructions": {
+              "arrival": [
+                {
+                  "id": "22206",
+                  "illustration": {
+                    "id": "4",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636373/fosxlhppgwqxkrs1ijbx.png",
+                    "alt_text": "Pull Ticket"
+                  },
+                  "text": "Pull a ticket when you enter. You must have this ticket in order to exit."
+                },
+                {
+                  "id": "22207",
+                  "illustration": {
+                    "id": "7",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636122/b2omz3upgcpjn44cyhjb.png",
+                    "alt_text": "Park Where"
+                  },
+                  "text": "Look for Down Ramp into the parking structure. Park only in spaces with a RED \"Airport and Visitor Parking\" Sign. Please pull into the space only enough so that no other vehicle can park behind you. Take a photo to remember the section and floor parked on."
+                },
+                {
+                  "id": "8354",
+                  "illustration": {
+                    "id": "88",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1522772553/oyiwh1r0jt9tr8hugzc1.png",
+                    "alt_text": "Shuttle"
+                  },
+                  "text": "Take elevator to the lobby level and wait for shuttle in front of building off of Century Blvd. at the sidewalk. Please keep driveways clear."
+                }
+              ],
+              "departure": [
+                {
+                  "id": "22208",
+                  "illustration": {
+                    "id": "88",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1522772553/oyiwh1r0jt9tr8hugzc1.png",
+                    "alt_text": "Shuttle"
+                  },
+                  "text": "When you return to LAX, please stand at the curb under the red \"Hotel &amp; Courtesy Shuttles\" sign at Ground Transportation on the Upper/Departures Level. Call 310-641-0706 to let them know you've arrived and to get a return shuttle time estimate."
+                },
+                {
+                  "id": "22210",
+                  "illustration": {
+                    "id": "9",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636043/rc6uuzecbw3nfth0hlky.png",
+                    "alt_text": "Pass Check Attendant"
+                  },
+                  "text": "<p>See cashier for ticket and reservation verification before exiting the facility. The cashier is located on the lobby floor, out the doors across from the security desk that is in the lobby.</p>\n<p>&nbsp;</p>"
+                }
+              ]
+            },
+            "transportation": {
+              "type": "scheduled_shuttle",
+              "contact_phone_number": "+1 310-641-0706",
+              "schedule": {
+                "fast_frequency": null,
+                "slow_frequency": 30,
+                "duration": 7
+              },
+              "images": [],
+              "hours_of_operation": {
+                "periods": [],
+                "text": [
+                  "This spot's shuttle operates 24/7."
+                ],
+                "always_open": true
+              }
+            }
+          },
+          "common": {
+            "vehicle_policy": {
+              "oversize_vehicle_policy": null,
+              "dimension_restrictions": {
+                "max_height": 74,
+                "max_length": 0,
+                "max_width": 0
+              }
+            },
+            "clearance_inches": 74,
+            "city": {
+              "name": "Los Angeles",
+              "slug": "los-angeles-parking",
+              "state": "CA"
+            },
+            "inventory": {
+              "default_quantity": 400
+            },
+            "title": "Airport Spectrum LAX - Covered Self Park",
+            "operator_display_name": "Airport Spectrum Parking",
+            "slug": "5757-w-century-blvd-cvrd-vlt",
+            "parent_facility_id": "",
+            "description": "",
+            "barcode_type": "qrcode",
+            "facility_type": "garage",
+            "navigation_tip": "Enter this location at 5757 W Century Blvd. This is the Airport Spectrum covered self-park garage. It is located on the north side of W Century Blvd. between Bellanca Ave. and Airport Blvd. You can only access this location traveling west on W Century Blvd. The garage entrance is underneath the 'Airport Spectrum' building signs, on the west end of the circle drive.",
+            "status": "on_sales_allowed",
+            "id": "4712",
+            "supported_fee_types": [
+              "blanket_fee",
+              "monthly_fee"
+            ],
+            "prompt_counts": [
+              {
+                "name": "Great value",
+                "emoji": "\ud83d\udcb0",
+                "count": 547
+              },
+              {
+                "name": "Safe & secure",
+                "emoji": "\ud83d\udd12",
+                "count": 541
+              },
+              {
+                "name": "Easy enter & exit",
+                "emoji": "\ud83d\ude4c",
+                "count": 493
+              },
+              {
+                "name": "Clear instructions",
+                "emoji": "\u2705",
+                "count": 447
+              },
+              {
+                "name": "Friendly staff",
+                "emoji": "\ud83d\ude03",
+                "count": 410
+              },
+              {
+                "name": "Clean facility",
+                "emoji": "\u2728",
+                "count": 365
+              }
+            ],
+            "visual_flags": [],
+            "parking_types": [
+              "monthly"
+            ],
+            "addresses": [
+              {
+                "id": "101315",
+                "city": "Los Angeles",
+                "state": "CA",
+                "street_address": "5757 West Century Boulevard",
+                "time_zone": "America/Los_Angeles",
+                "country": "US",
+                "postal_code": "90045",
+                "types": [
+                  "search",
+                  "walking_distance",
+                  "default_vehicle_entrance"
+                ],
+                "latitude": 33.945537,
+                "longitude": -118.383936
+              },
+              {
+                "id": "5233",
+                "city": "Los Angeles",
+                "state": "CA",
+                "street_address": "5757 West Century Boulevard",
+                "time_zone": "America/Los_Angeles",
+                "country": "US",
+                "postal_code": "90045",
+                "types": [
+                  "physical"
+                ],
+                "latitude": 33.945903,
+                "longitude": -118.38265800000002
+              }
+            ],
+            "restrictions": [
+              "Height Restriction: 6' 2\"",
+              "PLEASE NOTE: See the cashier for ticket and reservation verification before exiting the facility. The cashier is located on the lobby floor, out the doors across from the security desk that is in the lobby.",
+              "Shuttle Notice: Please allow up to 30 minutes for shuttle pickup and drop-off. Plan accordingly when traveling to the airport.",
+              "This facility does NOT allow in/out privileges. Using a parking reservation to exit on any day/time before the final date the parking reservation is over will change the status of the reservation to used and the same reservation will no longer be valid. The daily rate will apply once a reservation is used.",
+              "This facility\u2019s equipment does not accept SpotHero reservation extensions. If you need any additional time beyond your original reservation time, you will need to pay the facility directly at their rate.",
+              "When you return to LAX, please stand at the curb under the red \"Hotel &amp; Courtesy Shuttles\" sign at Ground Transportation on the Upper/Departures Level. Call 310-641-0706 to let them know you've arrived and to get a return shuttle time estimate."
+            ],
+            "alias_facility_ids": [],
+            "images": [
+              {
+                "id": "168715",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_1955,h_1142,q_50,x_977,y_571,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1714418925/muloc51aq0pyztgtiros.jpg",
+                "alt_text": ""
+              },
+              {
+                "id": "21622",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3000,h_2002,q_50,x_1500,y_1001,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1470707469/cgqf7gaodrmg3dwncpdy.jpg",
+                "alt_text": "5757 West Century Boulevard Parking"
+              },
+              {
+                "id": "21624",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3000,h_2002,q_50,x_1500,y_1001,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1470707478/pojyggaa99vvwj2vhwup.jpg",
+                "alt_text": "5757 West Century Boulevard Parking"
+              },
+              {
+                "id": "168712",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_4024,h_2028,q_50,x_2012,y_1014,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1714418923/jqake770stpholrksbl6.jpg",
+                "alt_text": ""
+              },
+              {
+                "id": "168713",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_4032,h_2568,q_50,x_2016,y_1284,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1714418923/uz5mv2whd1adgldgpg2v.jpg",
+                "alt_text": ""
+              },
+              {
+                "id": "168716",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_4032,h_3024,q_50,x_2016,y_1512,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1714418928/gzy3lyjctzsacblvs4f8.jpg",
+                "alt_text": ""
+              },
+              {
+                "id": "168714",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1714418925/yrkcwgl9rxwzkyjplgoo.jpg",
+                "alt_text": ""
+              }
+            ],
+            "fees": [],
+            "hours_of_operation": {
+              "periods": [],
+              "text": [
+                "This facility is open 24/7."
+              ],
+              "always_open": true
+            },
+            "rating": {
+              "average": 4.3,
+              "count": 1960,
+              "one_star_count": 137,
+              "two_star_count": 80,
+              "three_star_count": 129,
+              "four_star_count": 232,
+              "five_star_count": 1382
+            },
+            "cancellation": {
+              "allowed_by_customer": true,
+              "allowed_by_spothero_customer_service": true,
+              "minutes": 0
+            },
+            "company_id": 417,
+            "operator_id": 1039680,
+            "requirements": {
+              "printout": false,
+              "license_plate": false,
+              "phone_number": false
+            },
+            "oversize_fees_charged_onsite": false,
+            "allow_updating_reservation_after_entry": true,
+            "require_credit_card": true,
+            "is_scan_to_pay": false,
+            "is_part_of_loyalty_program": false,
+            "events": {
+              "allow_reservations_outside_hours_of_operations": false
+            },
+            "reservation_extension_enabled": false
+          }
+        }
+      },
+      {
+        "distance": {
+          "linear_meters": 704.2315482221134
+        },
+        "vehicle": null,
+        "rates": [
+          {
+            "airport": {
+              "tag": null,
+              "comparisons": null,
+              "redemption_type": "valet",
+              "parking_pass": {
+                "type": "valet",
+                "display_name": "Valet"
+              },
+              "amenities": [
+                {
+                  "type": "valet",
+                  "display_name": "Valet",
+                  "description": "A valet will park the users vehicle at this facility."
+                },
+                {
+                  "type": "paved",
+                  "display_name": "Lot - Uncovered",
+                  "description": "The surface of the facility is solid, such as asphalt or concrete."
+                },
+                {
+                  "type": "attendant",
+                  "display_name": "On-Site Staff",
+                  "description": "The facility has staff on-site for assistance and questions."
+                },
+                {
+                  "type": "shuttle",
+                  "display_name": "Airport Shuttle",
+                  "description": "The facility has a shuttle available to nearby destinations, like an airport."
+                }
+              ],
+              "lowest_daily_rate": {
+                "currency_code": "USD",
+                "value": 0
+              }
+            },
+            "quote": {
+              "meta": {
+                "quote_mac": "1100166402",
+                "quote_valid_until": "2026-09-14T10:00:00-07:00",
+                "partner_id": "",
+                "quote_token": ""
+              },
+              "total_price": {
+                "currency_code": "USD",
+                "value": 7403
+              },
+              "order": [
+                {
+                  "meta": {},
+                  "starts": "2026-09-10T10:00:00-07:00",
+                  "ends": "2026-09-14T10:00:00-07:00",
+                  "total_price": {
+                    "currency_code": "USD",
+                    "value": 7403
+                  },
+                  "facility_id": "7105",
+                  "rate_id": "1100166402",
+                  "items": [
+                    {
+                      "type": "rental",
+                      "short_description": "$16.25 x 4 days",
+                      "full_description": "",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 6500
+                      }
+                    },
+                    {
+                      "type": "optimization_fee",
+                      "short_description": "Additional Fees",
+                      "full_description": "This amount covers fees charged by the facility operator for costs such as airport charges, facility fees, and additional operator expenses, as estimated by SpotHero.",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 500
+                      }
+                    },
+                    {
+                      "type": "blanket_fee",
+                      "short_description": "Service Fee",
+                      "full_description": "The service fee helps us cover the costs of running our platform and providing services related to your reservation. For more information, visit our FAQs.",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 403
+                      }
+                    }
+                  ]
+                }
+              ],
+              "items": [
+                {
+                  "type": "rental",
+                  "short_description": "$16.25 x 4 days",
+                  "full_description": "",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 6500
+                  }
+                },
+                {
+                  "type": "optimization_fee",
+                  "short_description": "Additional Fees",
+                  "full_description": "This amount covers fees charged by the facility operator for costs such as airport charges, facility fees, and additional operator expenses, as estimated by SpotHero.",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 500
+                  }
+                },
+                {
+                  "type": "blanket_fee",
+                  "short_description": "Service Fee",
+                  "full_description": "The service fee helps us cover the costs of running our platform and providing services related to your reservation. For more information, visit our FAQs.",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 403
+                  }
+                }
+              ],
+              "advertised_price": {
+                "currency_code": "USD",
+                "value": 1625
+              }
+            }
+          }
+        ],
+        "availability": {
+          "unavailable_reasons": [],
+          "available_spaces": 32,
+          "available": true
+        },
+        "facility": {
+          "airport": {
+            "logo": {
+              "id": "103579",
+              "url": "https://res.cloudinary.com/spothero/image/upload/w_0,h_0,q_50,x_0,y_0,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1643065765/ubbqgbbnhx06iq4tgjc6.png",
+              "alt_text": "5985 West Century Boulevard Parking"
+            },
+            "redemption_instructions": {
+              "arrival": [
+                {
+                  "id": "22436",
+                  "illustration": {
+                    "id": "9",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636043/rc6uuzecbw3nfth0hlky.png",
+                    "alt_text": "Pass Check Attendant"
+                  },
+                  "text": "Show the valet your SpotHero Parking Pass, either printed or on a mobile device. The airport shuttle is located on the front drive of the hotel.\nPLEASE NOTE: If this is a self-park/valet assist reservation, please show the valet attendant your reservation.\u00a0 After doing so, park your vehicle in any \"non-reserved\" parking spot and head over to the shuttle bus.\u00a0\u00a0"
+                },
+                {
+                  "id": "22437",
+                  "illustration": {
+                    "id": "88",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1522772553/oyiwh1r0jt9tr8hugzc1.png",
+                    "alt_text": "Shuttle"
+                  },
+                  "text": "The valet will hand you a ticket and will park your car. You must have this ticket in order to exit. Please allow an additional 30 minutes to park your vehicle and for the short shuttle bus ride to your departure terminal."
+                }
+              ],
+              "departure": [
+                {
+                  "id": "39810",
+                  "illustration": {
+                    "id": "88",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1522772553/oyiwh1r0jt9tr8hugzc1.png",
+                    "alt_text": "Shuttle"
+                  },
+                  "text": "When you return to LAX and pick up your luggage, please leave the baggage claim, turn right, and look for the red sign that reads 'Hotel Shuttles'. Look for a light blue shuttle that reads 'Servicing\u00a0Sonestra\u00a0LAX and Spectrum Parking."
+                },
+                {
+                  "id": "39811",
+                  "illustration": {
+                    "id": "1",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636831/jxvqbxtqj6tvdvdv0ytj.png",
+                    "alt_text": "Valet Pass Check"
+                  },
+                  "text": "When you're ready to go, show the valet your ticket and your car will be retrieved.\n\u00a0\nPLEASE NOTE: If this is a self-park/valet assist reservation you may be asked to show the attendant on duty your reservation. Once you are ready to go, you may simply leave!\u00a0"
+                }
+              ]
+            },
+            "transportation": {
+              "type": "scheduled_shuttle",
+              "contact_phone_number": "+1 310-338-9466",
+              "schedule": {
+                "fast_frequency": 15,
+                "slow_frequency": 20,
+                "duration": 15
+              },
+              "images": [
+                {
+                  "id": "188515",
+                  "url": "https://res.cloudinary.com/spothero/image/upload/w_1210,h_999,q_50,x_605,y_499,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1724867100/onmrtipcgksvdg8vdqlc.png",
+                  "alt_text": ""
+                }
+              ],
+              "hours_of_operation": {
+                "periods": [],
+                "text": [
+                  "This spot's shuttle operates 24/7."
+                ],
+                "always_open": true
+              }
+            }
+          },
+          "common": {
+            "vehicle_policy": {
+              "oversize_vehicle_policy": null,
+              "dimension_restrictions": null
+            },
+            "clearance_inches": null,
+            "city": {
+              "name": "Los Angeles",
+              "slug": "los-angeles-parking",
+              "state": "CA"
+            },
+            "inventory": {
+              "default_quantity": 33
+            },
+            "title": "Sonesta LAX - Uncovered Valet",
+            "operator_display_name": "AAA Parking",
+            "slug": "5985-w-century-blvd",
+            "parent_facility_id": "",
+            "description": "",
+            "barcode_type": "qrcode",
+            "facility_type": "lot",
+            "navigation_tip": "Enter this location at 5985 W Century Blvd. This is the Sonesta LAX Valet Lot, operated by AAA Parking. It is located on the north side of Century Blvd. between Airport Blvd. and Avion Dr. You can only access this location traveling west on Century Blvd.",
+            "status": "on_sales_allowed",
+            "id": "7105",
+            "supported_fee_types": [
+              "blanket_fee",
+              "monthly_fee"
+            ],
+            "prompt_counts": [
+              {
+                "name": "Friendly staff",
+                "emoji": "\ud83d\ude03",
+                "count": 37
+              },
+              {
+                "name": "Easy enter & exit",
+                "emoji": "\ud83d\ude4c",
+                "count": 29
+              },
+              {
+                "name": "Safe & secure",
+                "emoji": "\ud83d\udd12",
+                "count": 29
+              },
+              {
+                "name": "Great value",
+                "emoji": "\ud83d\udcb0",
+                "count": 28
+              },
+              {
+                "name": "Clear instructions",
+                "emoji": "\u2705",
+                "count": 25
+              },
+              {
+                "name": "Clean facility",
+                "emoji": "\u2728",
+                "count": 23
+              }
+            ],
+            "visual_flags": [],
+            "parking_types": [],
+            "addresses": [
+              {
+                "id": "103649",
+                "city": "Los Angeles",
+                "state": "CA",
+                "street_address": "5985 West Century Boulevard",
+                "time_zone": "America/Los_Angeles",
+                "country": "US",
+                "postal_code": "90045",
+                "types": [
+                  "search",
+                  "walking_distance",
+                  "default_vehicle_entrance"
+                ],
+                "latitude": 33.9458064,
+                "longitude": -118.38890610000001
+              },
+              {
+                "id": "7744",
+                "city": "Los Angeles",
+                "state": "CA",
+                "street_address": "5985 W Century Blvd",
+                "time_zone": "America/Los_Angeles",
+                "country": "US",
+                "postal_code": "90045",
+                "types": [
+                  "physical"
+                ],
+                "latitude": 33.946329999999996,
+                "longitude": -118.38902999999999
+              }
+            ],
+            "restrictions": [
+              "Please allow an additional 30 minutes to park your vehicle and for the short shuttle bus ride to your departure terminal.",
+              "This listing is not for hotel guests. Hotel guests will be charged regular hotel parking fees."
+            ],
+            "alias_facility_ids": [],
+            "images": [
+              {
+                "id": "125352",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1663683642/s1e8e4ebu5el5wdsecld.jpg",
+                "alt_text": "5985 West Century Boulevard Parking"
+              },
+              {
+                "id": "125353",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1663683644/wo07aqnjzasx7cxgqxsr.jpg",
+                "alt_text": "5985 West Century Boulevard Parking"
+              },
+              {
+                "id": "125348",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1663683633/eaukzkfdiiabowyvngaa.jpg",
+                "alt_text": "5985 West Century Boulevard Parking"
+              },
+              {
+                "id": "125350",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1663683638/tdcyvszisujpwbzd6hzj.jpg",
+                "alt_text": "5985 West Century Boulevard Parking"
+              },
+              {
+                "id": "125351",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1663683641/iyw6tesowct2fyru1xif.jpg",
+                "alt_text": "5985 West Century Boulevard Parking"
+              },
+              {
+                "id": "125349",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1663683637/hddcimz72gax20pamren.jpg",
+                "alt_text": "5985 West Century Boulevard Parking"
+              },
+              {
+                "id": "125347",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1663683633/dd6knibftpv0ejfejvgj.jpg",
+                "alt_text": "5985 West Century Boulevard Parking"
+              }
+            ],
+            "fees": [],
+            "hours_of_operation": {
+              "periods": [],
+              "text": [
+                "This facility is open 24/7."
+              ],
+              "always_open": true
+            },
+            "rating": {
+              "average": 4,
+              "count": 158,
+              "one_star_count": 28,
+              "two_star_count": 2,
+              "three_star_count": 6,
+              "four_star_count": 13,
+              "five_star_count": 109
+            },
+            "cancellation": {
+              "allowed_by_customer": true,
+              "allowed_by_spothero_customer_service": true,
+              "minutes": 0
+            },
+            "company_id": 452,
+            "operator_id": 2159304,
+            "requirements": {
+              "printout": false,
+              "license_plate": true,
+              "phone_number": true
+            },
+            "oversize_fees_charged_onsite": false,
+            "allow_updating_reservation_after_entry": true,
+            "require_credit_card": true,
+            "is_scan_to_pay": false,
+            "is_part_of_loyalty_program": false,
+            "events": {
+              "allow_reservations_outside_hours_of_operations": false
+            },
+            "reservation_extension_enabled": true
+          }
+        }
+      },
+      {
+        "distance": {
+          "linear_meters": 736.6188072222743
+        },
+        "vehicle": null,
+        "rates": [
+          {
+            "airport": {
+              "tag": null,
+              "comparisons": null,
+              "redemption_type": "self",
+              "parking_pass": {
+                "type": "scan_in_out",
+                "display_name": "Scan In/Out"
+              },
+              "amenities": [
+                {
+                  "type": "self_park",
+                  "display_name": "Self Park",
+                  "description": "Users may park their own vehicles at this facility."
+                },
+                {
+                  "type": "covered",
+                  "display_name": "Garage - Covered",
+                  "description": "The facility has a roof over the vehicles."
+                },
+                {
+                  "type": "touchless",
+                  "display_name": "Touchless",
+                  "description": "Entering/exiting the facility does not require touching shared surfaces."
+                },
+                {
+                  "type": "attendant",
+                  "display_name": "On-Site Staff",
+                  "description": "The facility has staff on-site for assistance and questions."
+                },
+                {
+                  "type": "shuttle",
+                  "display_name": "Airport Shuttle",
+                  "description": "The facility has a shuttle available to nearby destinations, like an airport."
+                },
+                {
+                  "type": "wheelchair_accessible",
+                  "display_name": "Wheelchair Accessible",
+                  "description": "The facility is wheelchair accessible."
+                }
+              ],
+              "lowest_daily_rate": {
+                "currency_code": "USD",
+                "value": 0
+              }
+            },
+            "quote": {
+              "meta": {
+                "quote_mac": "1100157925",
+                "quote_valid_until": "2026-09-13T18:00:00-07:00",
+                "partner_id": "",
+                "quote_token": ""
+              },
+              "total_price": {
+                "currency_code": "USD",
+                "value": 6740
+              },
+              "order": [
+                {
+                  "meta": {},
+                  "starts": "2026-09-10T10:00:00-07:00",
+                  "ends": "2026-09-13T18:00:00-07:00",
+                  "total_price": {
+                    "currency_code": "USD",
+                    "value": 6740
+                  },
+                  "facility_id": "89053",
+                  "rate_id": "1100157925",
+                  "items": [
+                    {
+                      "type": "rental",
+                      "short_description": "$13.95 x 4 days",
+                      "full_description": "",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 5580
+                      }
+                    },
+                    {
+                      "type": "reservation_fee",
+                      "short_description": "Facility Fee",
+                      "full_description": "A fee determined by the garage operator to cover additional garage operator costs.",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 760
+                      }
+                    },
+                    {
+                      "type": "blanket_fee",
+                      "short_description": "Service Fee",
+                      "full_description": "The service fee helps us cover the costs of running our platform and providing services related to your reservation. For more information, visit our FAQs.",
+                      "price": {
+                        "currency_code": "USD",
+                        "value": 400
+                      }
+                    }
+                  ]
+                }
+              ],
+              "items": [
+                {
+                  "type": "rental",
+                  "short_description": "$13.95 x 4 days",
+                  "full_description": "",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 5580
+                  }
+                },
+                {
+                  "type": "reservation_fee",
+                  "short_description": "Facility Fee",
+                  "full_description": "A fee determined by the garage operator to cover additional garage operator costs.",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 760
+                  }
+                },
+                {
+                  "type": "blanket_fee",
+                  "short_description": "Service Fee",
+                  "full_description": "The service fee helps us cover the costs of running our platform and providing services related to your reservation. For more information, visit our FAQs.",
+                  "price": {
+                    "currency_code": "USD",
+                    "value": 400
+                  }
+                }
+              ],
+              "advertised_price": {
+                "currency_code": "USD",
+                "value": 1395
+              }
+            }
+          }
+        ],
+        "availability": {
+          "unavailable_reasons": [],
+          "available_spaces": 7,
+          "available": true
+        },
+        "facility": {
+          "airport": {
+            "logo": {
+              "id": "162669",
+              "url": "https://res.cloudinary.com/spothero/image/upload/w_296,h_266,q_50,x_148,y_133,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1707339999/pj8lwsto4tyhumgmka2o.jpg",
+              "alt_text": ""
+            },
+            "redemption_instructions": {
+              "arrival": [
+                {
+                  "id": "94027",
+                  "illustration": {
+                    "id": "6",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636215/egujzas3s3lavcix5mit.png",
+                    "alt_text": "Scan QR"
+                  },
+                  "text": "Please do not swipe a credit card to enter the facility, instead please scan your reservation.\nUpon entry, scan your reservation from your confirmation email and follow the on-screen instructions."
+                },
+                {
+                  "id": "94028",
+                  "illustration": {
+                    "id": "7",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636122/b2omz3upgcpjn44cyhjb.png",
+                    "alt_text": "Park Where"
+                  },
+                  "text": "Proceed to find parking on the rooftop and park anywhere that is not marked as \"reserved\"."
+                },
+                {
+                  "id": "94029",
+                  "illustration": {
+                    "id": "88",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1522772553/oyiwh1r0jt9tr8hugzc1.png",
+                    "alt_text": "Shuttle"
+                  },
+                  "text": "Take the elevator down to level 1 and follow the signs to the shuttle service waiting area on the west side of the parking garage.\nBoard the shuttle and head to the airport."
+                }
+              ],
+              "departure": [
+                {
+                  "id": "94030",
+                  "illustration": {
+                    "id": "88",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1522772553/oyiwh1r0jt9tr8hugzc1.png",
+                    "alt_text": "Shuttle"
+                  },
+                  "text": "Upon your return to LAX - In compliance with airport regulations, pick-up for Airport Center Parking guests is on the upper level (departures). Please head upstairs to the red sign for Hotel &amp; Private Parking Shuttles located outside of Ticketing. Text \"shuttle\" to (310) 439-5277 for airport pickup."
+                },
+                {
+                  "id": "94031",
+                  "illustration": {
+                    "id": "5",
+                    "url": "https://res.cloudinary.com/spothero/image/upload/v1408636305/yaemlosarlqngsj63tch.png",
+                    "alt_text": "See Ya (Gate)"
+                  },
+                  "text": "When you return to the garage, simply leave when you are ready to go!"
+                }
+              ]
+            },
+            "transportation": {
+              "type": "scheduled_shuttle",
+              "contact_phone_number": "+1 310-439-5277",
+              "schedule": {
+                "fast_frequency": 10,
+                "slow_frequency": 20,
+                "duration": 10
+              },
+              "images": [],
+              "hours_of_operation": {
+                "periods": [],
+                "text": [
+                  "This spot's shuttle operates 24/7."
+                ],
+                "always_open": true
+              }
+            }
+          },
+          "common": {
+            "vehicle_policy": {
+              "oversize_vehicle_policy": null,
+              "dimension_restrictions": {
+                "max_height": 98,
+                "max_length": 0,
+                "max_width": 0
+              }
+            },
+            "clearance_inches": 98,
+            "city": {
+              "name": "Los Angeles",
+              "slug": "los-angeles-parking",
+              "state": "CA"
+            },
+            "inventory": {
+              "default_quantity": 10
+            },
+            "title": "Airport Center LAX - Uncovered Rooftop Self Park",
+            "operator_display_name": "WallyPark Parking",
+            "slug": "5960-w-98th-st",
+            "parent_facility_id": "",
+            "description": "",
+            "barcode_type": "qrcode",
+            "facility_type": "garage",
+            "navigation_tip": "From I-405 North: Take Exit 46 toward LAX Airport/Century Blvd. Keep right at the fork, follow signs for Century Blvd W. Turn left at W. Century Blvd. We are on your right, just after Airport Blvd, next to the Sonesta. From I-405 South: Take the Century Blvd Exit. Turn left at La Cienega Blvd. Turn right onto Century Blvd. We are on your right, just after Airport Blvd, next to the Sonesta. From I-105 East: Take the Exit toward Sepulveda North/LAX. Turn right at 98th Street. We are on your right, next to the Sonesta.",
+            "status": "on_sales_allowed",
+            "id": "89053",
+            "supported_fee_types": [
+              "blanket_fee",
+              "facility_fee",
+              "monthly_fee"
+            ],
+            "prompt_counts": [
+              {
+                "name": "Easy enter & exit",
+                "emoji": "\ud83d\ude4c",
+                "count": 48
+              },
+              {
+                "name": "Clear instructions",
+                "emoji": "\u2705",
+                "count": 40
+              },
+              {
+                "name": "Great value",
+                "emoji": "\ud83d\udcb0",
+                "count": 39
+              },
+              {
+                "name": "Safe & secure",
+                "emoji": "\ud83d\udd12",
+                "count": 35
+              },
+              {
+                "name": "Clean facility",
+                "emoji": "\u2728",
+                "count": 27
+              },
+              {
+                "name": "Friendly staff",
+                "emoji": "\ud83d\ude03",
+                "count": 20
+              }
+            ],
+            "visual_flags": [],
+            "parking_types": [],
+            "addresses": [
+              {
+                "id": "117985",
+                "city": "Los Angeles",
+                "state": "CA",
+                "street_address": "5960 West 98th Street",
+                "time_zone": "America/Los_Angeles",
+                "country": "US",
+                "postal_code": "90045",
+                "types": [
+                  "search",
+                  "walking_distance",
+                  "default_vehicle_entrance"
+                ],
+                "latitude": 33.946291,
+                "longitude": -118.38822500000002
+              },
+              {
+                "id": "90112",
+                "city": "Los Angeles",
+                "state": "CA",
+                "street_address": "5960 West 98th Street",
+                "time_zone": "America/Los_Angeles",
+                "country": "US",
+                "postal_code": "90045",
+                "types": [
+                  "physical"
+                ],
+                "latitude": 33.946955,
+                "longitude": -118.388059
+              }
+            ],
+            "restrictions": [
+              "Airport Center Parking provides flexibility on arrival times. If you arrive before your reservation start time, tap the grey barcode to proceed with parking. You will only be charged additional if you exceed the total number of hours on your pre-paid reservation.",
+              "Complimentary shuttle service is provided to and from LAX 24/7. The shuttle departs every 10 - 20 minutes",
+              "Height Restriction: 8' 2\"",
+              "THIS CONTRACT LIMITS OUR LIABILITY - https://airportcenterparking.net/terms-and-conditions/.",
+              "WARNING: Breathing the air in this parking garage can expose you to chemicals including carbon monoxide and gasoline or diesel engine exhaust, which are known to the State of California to cause cancer and birth defects or other reproductive harm. Do not stay in this area longer than necessary. For more information go to www.P65Warnings.ca.gov/parking.",
+              "With this reservation, you MUST park on the garage rooftop. Failure to do so may result in a ticket and/or tow."
+            ],
+            "alias_facility_ids": [],
+            "images": [
+              {
+                "id": "190277",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1725904823/z1tsesyhr1nkm80bgxas.jpg",
+                "alt_text": ""
+              },
+              {
+                "id": "190278",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1725904825/bp3k842ektuoi0kukqpn.jpg",
+                "alt_text": ""
+              },
+              {
+                "id": "190279",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_750,h_689,q_50,x_375,y_344,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1725904826/c6gtdyieqxhi0osqhjpr.webp",
+                "alt_text": ""
+              },
+              {
+                "id": "190280",
+                "url": "https://res.cloudinary.com/spothero/image/upload/w_3024,h_4032,q_50,x_1512,y_2016,c_fill,g_xy_center,f_auto/c_scale,fl_relative,g_south_east,l_logos:spothero,o_27,w_0.25,x_0.05,y_0.05/v1725904829/fykkflyvcieuq3uin30q.jpg",
+                "alt_text": ""
+              }
+            ],
+            "fees": [
+              {
+                "effective_start": "2024-02-02T12:00:00Z",
+                "effective_end": "",
+                "fee_type": "facility_fee",
+                "rate_type": "percent",
+                "amount": {
+                  "currency_code": "USD",
+                  "value": 0
+                },
+                "per_day": false
+              },
+              {
+                "effective_start": "2026-01-31T12:00:00Z",
+                "effective_end": "",
+                "fee_type": "facility_fee",
+                "rate_type": "amount",
+                "amount": {
+                  "currency_code": "USD",
+                  "value": 202
+                },
+                "per_day": false
+              }
+            ],
+            "hours_of_operation": {
+              "periods": [],
+              "text": [
+                "This facility is open 24/7."
+              ],
+              "always_open": true
+            },
+            "rating": {
+              "average": 4.5,
+              "count": 146,
+              "one_star_count": 10,
+              "two_star_count": 2,
+              "three_star_count": 9,
+              "four_star_count": 12,
+              "five_star_count": 113
+            },
+            "cancellation": {
+              "allowed_by_customer": true,
+              "allowed_by_spothero_customer_service": true,
+              "minutes": 0
+            },
+            "company_id": 157,
+            "operator_id": 17755889,
+            "requirements": {
+              "printout": false,
+              "license_plate": true,
+              "phone_number": true
+            },
+            "oversize_fees_charged_onsite": false,
+            "allow_updating_reservation_after_entry": true,
+            "require_credit_card": true,
+            "is_scan_to_pay": false,
+            "is_part_of_loyalty_program": false,
+            "events": {
+              "allow_reservations_outside_hours_of_operations": false
+            },
+            "reservation_extension_enabled": true
+          }
+        }
+      }
+    ],
+    "display": {
+      "map_radius": 13117.177768046364,
+      "max_distance_meters": -1
+    },
+    "@next": "",
+    "tracking": {
+      "action_id": "",
+      "search_id": "e9308eea-fb8c-42c6-905e-406e0963ccf7"
+    }
+  }
+}
